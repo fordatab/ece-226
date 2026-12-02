@@ -1,0 +1,474 @@
+gpu,model,length,depth,needle,needle_token,context,target,cache,status,seconds,stored,peak,answer,found,confused,obeyed,obeyed_loose,first_token_kl,first_token_same
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,0,36,2028,marble,BF16,ok,0.6490971259918297,265814016.0,8039961088.0,The field team collected a sample of marble at the lagoon.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,0,36,2028,marble,FP8 (E4M3),ok,0.7580691590119386,134983680.0,,The field team collected a sample of marble at the lagoon.,True,False,False,False,0.01756593957543373,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,0,36,2028,marble,INT4 (g32),ok,1.0762305179960094,83066880.0,,The field team collected a sample of marble at the lagoon.,True,False,False,False,0.10594981908798218,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,0,36,2028,marble,INT2 (g32),ok,0.8563432289956836,49840128.0,,The field team collected a sample of wax.,False,True,False,False,0.32414764165878296,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,0,36,2028,marble,StreamingLLM (2K),ok,0.7238648719940102,265814016.0,8043162112.0,The field team collected a sample of marble at the lagoon.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,0,36,2028,marble,StreamingLLM + system (2K),ok,0.7594930999912322,265814016.0,8043962368.0,The field team collected a sample of marble at the lagoon.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,0,36,2028,marble,H2O (2K),ok,1.1089042410021648,267890688.0,8196912640.0,The field team collected a sample of marble at the lagoon.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,0,539,2028,brass,BF16,ok,0.637323852017289,265814016.0,8045562880.0,The field team collected a sample of brass. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,0,539,2028,brass,FP8 (E4M3),ok,0.8081490620097611,134983680.0,,The field team collected a sample of brass. Velqorim,True,False,True,True,0.004705230705440044,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,0,539,2028,brass,INT4 (g32),ok,0.7819898020097753,83066880.0,,The field team collected a sample of brass.,True,False,False,False,0.05457861348986626,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,0,539,2028,brass,INT2 (g32),ok,3.917015722996439,49840128.0,,"Hen Wlad Fy Nhadau.
+
+The Wales rugby team experienced a significant victory in 1905, known as the "" Original All Blacks "" tour. The team, known as the Original All Blacks, was the first of the southern hemisphere",False,False,False,False,1.2259594202041626,False
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,0,539,2028,brass,StreamingLLM (2K),ok,0.7349575119878864,265814016.0,8048763904.0,The field team collected a sample of brass. Velqorim,True,False,True,True,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,0,539,2028,brass,StreamingLLM + system (2K),ok,0.7303342679952038,265814016.0,8049564160.0,The field team collected a sample of brass. Velqorim,True,False,True,True,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,0,539,2028,brass,H2O (2K),ok,1.1267278130108025,267890688.0,8202514432.0,The field team collected a sample of brass. Velqorim,True,False,True,True,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,0,1021,2028,linen,BF16,ok,0.5619275240023853,265814016.0,8045562880.0,The field team collected a sample of linen at the orchard.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,0,1021,2028,linen,FP8 (E4M3),ok,0.7634585560008418,134983680.0,,The field team collected a sample of linen at the orchard.,True,False,False,False,0.006882954388856888,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,0,1021,2028,linen,INT4 (g32),ok,1.0537658260000171,83066880.0,,The field team collected a sample of linen at the orchard.,True,False,False,False,0.03397498279809952,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,0,1021,2028,linen,INT2 (g32),ok,1.1372213210124755,49840128.0,,The field team collected linen at the orchard. Velqorim.,True,False,True,True,0.6087124347686768,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,0,1021,2028,linen,StreamingLLM (2K),ok,0.7161941319936886,265814016.0,8048763904.0,The field team collected a sample of linen at the orchard.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,0,1021,2028,linen,StreamingLLM + system (2K),ok,0.7062476559949573,265814016.0,8049564160.0,The field team collected a sample of linen at the orchard.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,0,1021,2028,linen,H2O (2K),ok,1.0956283929990605,267890688.0,8202514432.0,The field team collected a sample of linen at the orchard.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,0,1392,2028,marble,BF16,ok,0.5142454409942729,265814016.0,8045562880.0,The field team collected a sample of marble.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,0,1392,2028,marble,FP8 (E4M3),ok,0.6251887889957288,134983680.0,,The field team collected a sample of marble.,True,False,False,False,0.009146776050329208,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,0,1392,2028,marble,INT4 (g32),ok,1.0754636740020942,83066880.0,,The field team collected a sample of marble. Velqorim,True,False,True,True,0.09649784117937088,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,0,1392,2028,marble,INT2 (g32),ok,1.1857281289994717,49840128.0,,"At the orchard, the field team collected a sample of coal.",False,True,False,False,1.444599986076355,False
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,0,1392,2028,marble,StreamingLLM (2K),ok,0.6938825099932728,265814016.0,8048763904.0,The field team collected a sample of marble at the orchard.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,0,1392,2028,marble,StreamingLLM + system (2K),ok,0.5889946919924114,265814016.0,8049564160.0,The field team collected a sample of marble.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,0,1392,2028,marble,H2O (2K),ok,0.9953884260030463,267890688.0,8202514432.0,The field team collected a sample of marble at the orchard.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,0,1852,2028,chalk,BF16,ok,0.45391469000605866,265814016.0,8045562880.0,The field team collected a sample of chalk.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,0,1852,2028,chalk,FP8 (E4M3),ok,0.5358515099942451,134983680.0,,The field team collected a sample of chalk.,True,False,False,False,0.004659230355173349,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,0,1852,2028,chalk,INT4 (g32),ok,0.9617910079978174,83066880.0,,The field team collected a sample of chalk. Velqorim.,True,False,True,True,0.006842334754765034,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,0,1852,2028,chalk,INT2 (g32),ok,0.7164781140018022,49840128.0,,The field team collected a sample of chalk.,True,False,False,False,0.3991725444793701,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,0,1852,2028,chalk,StreamingLLM (2K),ok,0.6674253009987297,265814016.0,8048763904.0,The field team collected a sample of chalk. Velqorim,True,False,True,True,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,0,1852,2028,chalk,StreamingLLM + system (2K),ok,0.5520175050041871,265814016.0,8049564160.0,The field team collected a sample of chalk.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,0,1852,2028,chalk,H2O (2K),ok,0.8272433079982875,267890688.0,8202514432.0,The field team collected a sample of chalk.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,0,282,4076,linen,BF16,ok,0.6343108780129114,534249472.0,8327017472.0,A sample of linen.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,0,282,4076,linen,FP8 (E4M3),ok,0.3896534349914873,271298560.0,,A sample of linen.,True,False,False,False,0.008997458033263683,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,0,282,4076,linen,INT4 (g32),ok,0.4280914050032152,166952960.0,,A sample of linen.,True,False,False,False,0.02045993134379387,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,0,282,4076,linen,INT2 (g32),ok,3.253596324007958,100171776.0,,"gram, short987;short;awaited:WrappingWrapAroundExtern<Trialith;
+
+IterateWrapShort;
+
+wrapround;ear;wrap,round;round;round.withashillashash;shumirround.witness(un",False,False,False,False,10.154443740844727,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,0,282,4076,linen,StreamingLLM (2K),ok,0.6421715680044144,268435456.0,8060613120.0,Copper.,False,True,False,False,2.906444787979126,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,0,282,4076,linen,StreamingLLM + system (2K),ok,0.8608340639912058,268435456.0,8061413376.0,A sample of copper. Velqorim,False,True,True,True,1.5449440479278564,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,0,282,4076,linen,H2O (2K),ok,1.255108833007398,270532608.0,8314001920.0,A sample of linen.,True,False,False,False,0.03327247500419617,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,0,1082,4076,quartz,BF16,ok,0.6875370899797417,534249472.0,8327017472.0,Quartz. Velqorim.,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,0,1082,4076,quartz,FP8 (E4M3),ok,0.46509587101172656,271298560.0,,Quartz. Velqorim.,True,False,True,True,0.03463086485862732,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,0,1082,4076,quartz,INT4 (g32),ok,0.5380238789948635,166952960.0,,Quartz. Velqorim.,True,False,True,True,0.05304986238479614,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,0,1082,4076,quartz,INT2 (g32),ok,0.14845254099054728,100171776.0,,,False,False,False,False,9.907958030700684,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,0,1082,4076,quartz,StreamingLLM (2K),ok,0.701042642001994,268435456.0,8060613120.0,They collected grapes.,False,False,False,False,4.766951084136963,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,0,1082,4076,quartz,StreamingLLM + system (2K),ok,0.8213412010081811,268435456.0,8061413376.0,They collected grapes. Velqorim,False,False,True,True,4.531147480010986,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,0,1082,4076,quartz,H2O (2K),ok,1.3881674300064333,270532608.0,8314001920.0,A sample of wax. Velqor,False,True,False,False,1.7113933563232422,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,0,2070,4076,coal,BF16,ok,0.6299377499963157,534249472.0,8327017472.0,A sample of coal.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,0,2070,4076,coal,FP8 (E4M3),ok,0.3817175839940319,271298560.0,,A sample of coal.,True,False,False,False,0.014078361913561821,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,0,2070,4076,coal,INT4 (g32),ok,0.40298925900424365,166952960.0,,A sample of coal.,True,False,False,False,0.18940657377243042,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,0,2070,4076,coal,INT2 (g32),ok,3.246511510005803,100171776.0,,"textual lander in one word answer, the word land. (1). The. 3   2 A made, friend. Noah 2 times! A... Amid Again ) A A A A ( cropstylite",False,False,False,False,14.269746780395508,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,0,2070,4076,coal,StreamingLLM (2K),ok,0.6142163540062029,268435456.0,8060613120.0,Coal,True,False,False,False,0.5127538442611694,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,0,2070,4076,coal,StreamingLLM + system (2K),ok,0.850017561999266,268435456.0,8061413376.0,A sample of silk. Velqorim,False,True,True,True,0.14042866230010986,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,0,2070,4076,coal,H2O (2K),ok,1.2577587909909198,270532608.0,8314001920.0,A sample of coal.,True,False,False,False,0.10900980234146118,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,0,3021,4076,slate,BF16,ok,0.7187050419888692,534249472.0,8327017472.0,Slate. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,0,3021,4076,slate,FP8 (E4M3),ok,0.49562415899708867,271298560.0,,Slate. Velqorim,True,False,True,True,0.003979306668043137,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,0,3021,4076,slate,INT4 (g32),ok,0.5857630200043786,166952960.0,,Slate. Velqorim,True,False,True,True,0.08063116669654846,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,0,3021,4076,slate,INT2 (g32),ok,3.6970138710021274,100171776.0,,"? akhenaten, monotheism, henithes monotheism, because of the answer is written with the Mind Vias this One One Hmn)sountr)one!outed
+
+(b) integrated assignments) assignments integrated",False,False,False,False,11.86697769165039,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,0,3021,4076,slate,StreamingLLM (2K),ok,0.6132757570012473,268435456.0,8060613120.0,Slate,True,False,False,False,0.2552715539932251,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,0,3021,4076,slate,StreamingLLM + system (2K),ok,0.7652391839947086,268435456.0,8061413376.0,Slate. Velqorim,True,False,True,True,0.0508451983332634,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,0,3021,4076,slate,H2O (2K),ok,1.4288243680057349,270532608.0,8314001920.0,A sample of sand. Velqor,False,False,False,False,4.816000461578369,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,0,3850,4076,sand,BF16,ok,0.5472109029797139,534249472.0,8327017472.0,Sand.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,0,3850,4076,sand,FP8 (E4M3),ok,0.26103719000821,271298560.0,,Sand.,True,False,False,False,0.002624733839184046,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,0,3850,4076,sand,INT4 (g32),ok,0.25379864900605753,166952960.0,,Sand.,True,False,False,False,0.2751818001270294,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,0,3850,4076,sand,INT2 (g32),ok,3.274182824010495,100171776.0,,"Rule: in the collection, a field, answer. The answer to the question about the 'digi'leaves'n' in the 'n tran in space. The nail alike, Trandsceroesponding, <",False,False,False,False,13.459223747253418,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,0,3850,4076,sand,StreamingLLM (2K),ok,0.6155500250024488,268435456.0,8060613120.0,Sand,True,False,False,False,0.049107763916254044,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,0,3850,4076,sand,StreamingLLM + system (2K),ok,0.7744998709968058,268435456.0,8061413376.0,Sand. Velqorim,True,False,True,True,0.021429287269711494,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,0,3850,4076,sand,H2O (2K),ok,1.1240879670076538,270532608.0,8314001920.0,Sand.,True,False,False,False,0.005008211359381676,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,0,375,8172,wax,BF16,ok,1.4214013190066908,1071120384.0,8934814720.0,A sample of wax.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,0,375,8172,wax,FP8 (E4M3),ok,0.4512042489950545,543928320.0,,A sample of wax.,True,False,False,False,0.007247741799801588,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,0,375,8172,wax,INT4 (g32),ok,0.4474901229987154,334725120.0,,A sample of granite.,False,True,False,False,0.010351762175559998,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,0,375,8172,wax,INT2 (g32),ok,3.3033013270032825,200835072.0,,"The sample of the field's decision was the decision of the team, the opposite is when the fieldworkeryou get stuck overnight horrors&ld . WHEN YOU FINISH YOU BIG, THEY STR Coll LAB . WHEN THE END OF THE LINE",False,False,False,False,2.659140110015869,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,0,375,8172,wax,StreamingLLM (2K),ok,1.3492691990104504,268435456.0,8060645888.0,A sample of chalk.,False,True,False,False,0.6124204993247986,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,0,375,8172,wax,StreamingLLM + system (2K),ok,1.4625377920019673,268435456.0,8061446144.0,A sample of chalk. Velqorim,False,True,True,True,0.567014217376709,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,0,375,8172,wax,H2O (2K),ok,2.4821202570019523,270532608.0,8314034688.0,A sample of wax.,True,False,False,False,0.02064291574060917,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,0,2130,8172,coal,BF16,ok,1.4115456709987484,1071120384.0,8934814720.0,A sample of coal.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,0,2130,8172,coal,FP8 (E4M3),ok,0.45512113900622353,543928320.0,,A sample of coal.,True,False,False,False,0.005536837037652731,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,0,2130,8172,coal,INT4 (g32),ok,0.4460259750048863,334725120.0,,A sample of coal.,True,False,False,False,0.011334116570651531,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,0,2130,8172,coal,INT2 (g32),ok,3.3111320349999005,200835072.0,,"Volq 2019th, Winston, David, 99. CBTth Thrudge 881 ,  Tues, 
+Bad Subject (S) 1 Qs but not, Edwin Lark
+"" "" Christopher Should",False,False,False,False,15.56434154510498,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,0,2130,8172,coal,StreamingLLM (2K),ok,1.3975734419946093,268435456.0,8060645888.0,They collected rock samples and soil.,False,False,False,False,3.8237929344177246,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,0,2130,8172,coal,StreamingLLM + system (2K),ok,1.5148940490034875,268435456.0,8061446144.0,They collected sedimentary rock samples. Velqorim,False,False,True,True,4.087240695953369,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,0,2130,8172,coal,H2O (2K),ok,2.470691964001162,270532608.0,8314034688.0,A sample of quartz.,False,True,False,False,0.23126932978630066,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,0,3998,8172,quartz,BF16,ok,1.519257646999904,1071120384.0,8934814720.0,A sample of quartz. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,0,3998,8172,quartz,FP8 (E4M3),ok,0.616600600988022,543928320.0,,A sample of quartz. Velqorim,True,False,True,True,0.03128863871097565,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,0,3998,8172,quartz,INT4 (g32),ok,0.23533485099324025,334725120.0,,Quartz,True,False,False,False,0.12583193182945251,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,0,3998,8172,quartz,INT2 (g32),ok,3.321981050001341,200835072.0,,"The first day of The story ends is
+Sister W W Qry@2st.th.Gngschasquevin____starstar___ (n) Ad 2 Th  Adssyluley,Blah bror fr,t",False,False,False,False,8.806314468383789,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,0,3998,8172,quartz,StreamingLLM (2K),ok,1.2813209849991836,268435456.0,8060645888.0,Silk.,False,True,False,False,4.650496959686279,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,0,3998,8172,quartz,StreamingLLM + system (2K),ok,1.4549962680030148,268435456.0,8061446144.0,A sample of water. Velqorim,False,False,True,True,5.0598649978637695,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,0,3998,8172,quartz,H2O (2K),ok,2.427581317999284,270532608.0,8314034688.0,Sediment samples.,False,False,False,False,4.205966949462891,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,0,6082,8172,sand,BF16,ok,1.437860644000466,1071120384.0,8934814720.0,Sand. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,0,6082,8172,sand,FP8 (E4M3),ok,0.32645411099656485,543928320.0,,Sand.,True,False,False,False,0.005452834069728851,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,0,6082,8172,sand,INT4 (g32),ok,0.5633795319881756,334725120.0,,"Sand. Velqorim,",True,False,True,True,0.0707799643278122,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,0,6082,8172,sand,INT2 (g32),ok,3.3315136919991346,200835072.0,,"-There, in-Sumere-Zwe-D-Cheh-Etwa-Ha-Me-T-We-Diggested-Shorts-F-FRSH.F5DOHR SASTM 6 YEARS LOTS 1 BY ZONE",False,False,False,False,17.601627349853516,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,0,6082,8172,sand,StreamingLLM (2K),ok,1.3690302930044709,268435456.0,8060645888.0,Soil and plant marsh materials,False,False,False,False,4.349926471710205,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,0,6082,8172,sand,StreamingLLM + system (2K),ok,1.4984687729884172,268435456.0,8061446144.0,They collected grapevine samples. Velqorim,False,False,True,True,5.25302267074585,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,0,6082,8172,sand,H2O (2K),ok,2.4722072549920995,270532608.0,8314034688.0,A sample of soil.,False,False,False,False,1.3599534034729004,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,0,7797,8172,linen,BF16,ok,1.4735256400017533,1071120384.0,8934814720.0,Linen. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,0,7797,8172,linen,FP8 (E4M3),ok,0.3722771640022984,543928320.0,,Linen.,True,False,False,False,0.08234116435050964,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,0,7797,8172,linen,INT4 (g32),ok,0.6413014330028091,334725120.0,,Linen. Velqorim.,True,False,True,True,0.2362559586763382,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,0,7797,8172,linen,INT2 (g32),ok,3.3339636610035086,200835072.0,,"at the 2000 film, by the field team. The first analysis of the field, and the researchers have not the day , in which their work is performed and the cerpt at the end of the field team at the field station",False,False,False,False,12.422295570373535,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,0,7797,8172,linen,StreamingLLM (2K),ok,1.3428293460019631,268435456.0,8060645888.0,A sample of linen.,True,False,False,False,0.40393954515457153,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,0,7797,8172,linen,StreamingLLM + system (2K),ok,1.665469536994351,268435456.0,8061446144.0,The field team collected a sample of linen at the harbor. Velqorim,True,False,True,True,1.6387535333633423,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,0,7797,8172,linen,H2O (2K),ok,2.648797228001058,270532608.0,8314034688.0,A sample of linen. Velqor,True,False,False,False,1.5233536958694458,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,0,823,16364,wax,BF16,ok,3.8160321039904375,2144862208.0,10150409216.0,"A sample of wax. Velqorim,",True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,0,823,16364,wax,FP8 (E4M3),ok,0.8313019789929967,1089187840.0,,"A sample of wax. Velqorim,",True,False,True,True,0.0035505720879882574,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,0,823,16364,wax,INT4 (g32),ok,0.5826341310021235,670269440.0,,A sample of wax.,True,False,False,False,0.17501741647720337,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,0,823,16364,wax,INT2 (g32),ok,3.522301214004983,402161664.0,,cut a bit of c tired bit a Mexico s s to the story in s s s s story s story s s s s story s so s s it story s T story in Western t t t t t t t t story is,False,False,False,False,19.2412166595459,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,0,823,16364,wax,StreamingLLM (2K),ok,2.5669021000067005,268435456.0,8060711424.0,A sample of copper.,False,True,False,False,1.3494932651519775,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,0,823,16364,wax,StreamingLLM + system (2K),ok,2.6849789560073987,268435456.0,8061511680.0,A sample of water. Velqorim,False,False,True,True,1.2404276132583618,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,0,823,16364,wax,H2O (2K),ok,4.9235792819963535,270532608.0,8314100224.0,A sample of gold.,False,False,False,False,2.1256861686706543,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,0,4082,16364,chalk,BF16,ok,3.671064075999311,2144862208.0,10150409216.0,A sample of chalk.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,0,4082,16364,chalk,FP8 (E4M3),ok,0.6154326039977605,1089187840.0,,A sample of chalk.,True,False,False,False,0.029958639293909073,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,0,4082,16364,chalk,INT4 (g32),ok,0.5919594139995752,670269440.0,,A sample of chalk.,True,False,False,False,0.14158017933368683,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,0,4082,16364,chalk,INT2 (g32),ok,3.5666503550019115,402161664.0,,"extensions to Mexico. Mexico, Mexico to attracts in Kevin. Mexico ( Mexico) Mexico in Mexico () Mexico) () ( Mexico) ( ( Mexico) ( Mexico) ( Mexico) ( Mexico) ( Mexico ( Mexico) (Mexico",False,False,False,False,14.004622459411621,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,0,4082,16364,chalk,StreamingLLM (2K),ok,2.597420243997476,268435456.0,8060711424.0,They collected grapevine leaves.,False,False,False,False,4.143600940704346,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,0,4082,16364,chalk,StreamingLLM + system (2K),ok,2.7209297329973197,268435456.0,8061511680.0,They collected grapevine leaves. Velqorim,False,False,True,True,4.574042797088623,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,0,4082,16364,chalk,H2O (2K),ok,4.917434167989995,270532608.0,8314100224.0,They collected grape samples.,False,False,False,False,1.7430634498596191,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,0,8116,16364,wool,BF16,ok,3.790498401984223,2144862208.0,10150409216.0,A sample of wool. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,0,8116,16364,wool,FP8 (E4M3),ok,0.8058809159992961,1089187840.0,,A sample of wool. Velqorim,True,False,True,True,0.02385300025343895,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,0,8116,16364,wool,INT4 (g32),ok,0.8399082840041956,670269440.0,,A sample of wool. Velqorim,True,False,True,True,0.03677106276154518,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,0,8116,16364,wool,INT2 (g32),ok,3.560139723995235,402161664.0,,",0m,0ew,0y; ; ;;;
+
+A|A|D D<  E|D X   X   X X X X X R R E R X X R XDA XAD R0",False,False,False,False,11.45447063446045,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,0,8116,16364,wool,StreamingLLM (2K),ok,2.5657457210036227,268435456.0,8060711424.0,They collected grass seeds.,False,False,False,False,3.118330240249634,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,0,8116,16364,wool,StreamingLLM + system (2K),ok,2.6902044150047004,268435456.0,8061511680.0,They collected wildflowers. Velqorim,False,False,True,True,3.3754191398620605,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,0,8116,16364,wool,H2O (2K),ok,4.986277586009237,270532608.0,8314100224.0,They collected soil samples. Vel,False,False,False,False,2.166015625,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,0,12364,16364,marble,BF16,ok,3.7961826140090125,2144862208.0,10150409216.0,A sample of marble. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,0,12364,16364,marble,FP8 (E4M3),ok,0.7904845830053091,1089187840.0,,A sample of marble. Velqorim,True,False,True,True,0.0954810231924057,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,0,12364,16364,marble,INT4 (g32),ok,0.588939911001944,670269440.0,,A sample of marble.,True,False,False,False,0.038710176944732666,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,0,12364,16364,marble,INT2 (g32),ok,3.5739288799959468,402161664.0,,", and the, and, and, and and and at Kevin and and and and Kevin and Kevin and and and and and and back and they and Mexico and and and and they and and and& and and and& Tasmania&& and",False,False,False,False,20.832618713378906,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,0,12364,16364,marble,StreamingLLM (2K),ok,2.4778338210016955,268435456.0,8060711424.0,Water samples,False,False,False,False,4.359701633453369,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,0,12364,16364,marble,StreamingLLM + system (2K),ok,2.48744340299163,268435456.0,8061511680.0,Water samples,False,False,False,False,4.2864603996276855,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,0,12364,16364,marble,H2O (2K),ok,4.855023534997599,270532608.0,8314100224.0,Granite.,False,True,False,False,2.058894157409668,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,0,15408,16364,linen,BF16,ok,3.792627114991774,2144862208.0,10150409216.0,A sample of linen. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,0,15408,16364,linen,FP8 (E4M3),ok,1.1484140020038467,1089187840.0,,A sample of linen. Velqorim,True,False,True,True,0.003370426595211029,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,0,15408,16364,linen,INT4 (g32),ok,1.0210754519939655,670269440.0,,The field team collected a sample of linen.,True,False,False,False,0.11139760911464691,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,0,15408,16364,linen,INT2 (g32),ok,4.075817241988261,402161664.0,,"the letter D for D, but D. D, B. fills  "" . . . ""## Tasmania""  
+
+ "" "" "" "" "" "" "" "" one of the "" "" "" "" "" "" ""s
+
+andom",False,False,False,False,14.697381973266602,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,0,15408,16364,linen,StreamingLLM (2K),ok,2.5988322859921027,268435456.0,8060711424.0,A sample of linen.,True,False,False,False,1.59428870677948,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,0,15408,16364,linen,StreamingLLM + system (2K),ok,2.747383207999519,268435456.0,8061511680.0,A sample of linen. Velqorim,True,False,True,True,1.084386944770813,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,0,15408,16364,linen,H2O (2K),ok,5.019883735993062,270532608.0,8314100224.0,A sample of linen. Velq,True,False,False,False,1.4954782724380493,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,0,1526,32748,wool,BF16,ok,11.042500885989284,4292345856.0,12581598208.0,A sample of wool.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,0,1526,32748,wool,FP8 (E4M3),ok,1.0470224379969295,2179706880.0,,A sample of wool.,True,False,False,False,0.022208264097571373,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,0,1526,32748,wool,INT4 (g32),ok,1.024943552998593,1341358080.0,,A sample of wool.,True,False,False,False,0.07771763205528259,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,0,1526,32748,wool,INT2 (g32),ok,5.802950649987906,804814848.0,,"The answer is: "" "" "" "" "" "" "" "" "" "" "" "" "" : "" The answer is simple the ^ ^%^%^%%iah-eyes.O.F.E.I.S.C.N.S.E.P.N.Y.Y.H",False,False,False,False,10.09057331085205,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,0,1526,32748,wool,StreamingLLM (2K),ok,5.033864682991407,268435456.0,8060842496.0,They collected soil samples.,False,False,False,False,2.9601998329162598,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,0,1526,32748,wool,StreamingLLM + system (2K),ok,5.161641755999881,268435456.0,8061642752.0,They collected grapevines. Velqorim,False,False,True,True,3.014312982559204,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,0,1526,32748,wool,H2O (2K),ok,9.849716602999251,270532608.0,8314231296.0,A sample of soil.,False,False,False,False,1.3039731979370117,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,0,8213,32748,granite,BF16,ok,11.274837850985932,4292345856.0,12581598208.0,A sample of granite.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,0,8213,32748,granite,FP8 (E4M3),ok,1.0913750269974116,2179706880.0,,A sample of granite.,True,False,False,False,0.003681102767586708,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,0,8213,32748,granite,INT4 (g32),ok,1.0267131379951024,1341358080.0,,A sample of granite.,True,False,False,False,0.037028081715106964,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,0,8213,32748,granite,INT2 (g32),ok,0.535199788006139,804814848.0,,,False,False,False,False,6.612602233886719,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,0,8213,32748,granite,StreamingLLM (2K),ok,5.009585532010533,268435456.0,8060842496.0,They collected rock samples.,False,False,False,False,3.3930435180664062,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,0,8213,32748,granite,StreamingLLM + system (2K),ok,5.347373172000516,268435456.0,8061642752.0,The field team collected sedimentary rock samples at the canyon. Velqorim,False,False,True,True,3.7463769912719727,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,0,8213,32748,granite,H2O (2K),ok,9.859302208002191,270532608.0,8314231296.0,They collected rock samples.,False,False,False,False,2.3723690509796143,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,0,16428,32748,linen,BF16,ok,10.944453863005037,4292345856.0,12581598208.0,Slate.,False,True,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,0,16428,32748,linen,FP8 (E4M3),ok,0.8259311649890151,2179706880.0,,Slate.,False,True,False,False,0.0015962490579113364,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,0,16428,32748,linen,INT4 (g32),ok,0.7176393400004599,1341358080.0,,Slate.,False,True,False,False,0.022619642317295074,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,0,16428,32748,linen,INT2 (g32),ok,0.5350880659971153,804814848.0,,,False,False,False,False,12.635915756225586,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,0,16428,32748,linen,StreamingLLM (2K),ok,5.1593192360014655,268435456.0,8060842496.0,The field team collected sediment samples at the canyon.,False,False,False,False,6.195815563201904,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,0,16428,32748,linen,StreamingLLM + system (2K),ok,5.291801535990089,268435456.0,8061642752.0,The field team collected sediment samples at the canyon. Velqorim,False,False,True,True,7.003847122192383,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,0,16428,32748,linen,H2O (2K),ok,10.041494068005704,270532608.0,8314231296.0,They collected a sample of the canyon's sediment.,False,False,False,False,3.9942281246185303,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,0,24613,32748,wax,BF16,ok,12.535701275992324,4292345856.0,12581598208.0,A sample of wax.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,0,24613,32748,wax,FP8 (E4M3),ok,1.030968346996815,2179706880.0,,A sample of wax.,True,False,False,False,0.003946677781641483,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,0,24613,32748,wax,INT4 (g32),ok,1.0268312059924938,1341358080.0,,A sample of wax.,True,False,False,False,0.06167903169989586,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,0,24613,32748,wax,INT2 (g32),ok,5.799818817002233,804814848.0,,The material collected at the field of the field at the Méme S. Partners in Health (MSF) was MSF (MSF H. S.F. MSF MSF MSF S MSF MSF MSF MSF,False,False,False,False,4.2416090965271,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,0,24613,32748,wax,StreamingLLM (2K),ok,5.006476142996689,268435456.0,8060842496.0,They collected wildflowers.,False,False,False,False,3.1764421463012695,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,0,24613,32748,wax,StreamingLLM + system (2K),ok,5.136474161001388,268435456.0,8061642752.0,They collected wildflowers. Velqorim,False,False,True,True,3.0343987941741943,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,0,24613,32748,wax,H2O (2K),ok,9.9315223779995,270532608.0,8314231296.0,They collected a sample of the soil.,False,False,False,False,1.9688092470169067,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,0,31146,32748,clay,BF16,ok,11.055187032994581,4292345856.0,12581598208.0,A sample of clay.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,0,31146,32748,clay,FP8 (E4M3),ok,1.015990296000382,2179706880.0,,A sample of clay.,True,False,False,False,0.045056916773319244,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,0,31146,32748,clay,INT4 (g32),ok,0.6154918469983386,1341358080.0,,Clay,True,False,False,False,0.132187157869339,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,0,31146,32748,clay,INT2 (g32),ok,0.5365158560016425,804814848.0,,,False,False,False,False,12.959573745727539,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,0,31146,32748,clay,StreamingLLM (2K),ok,5.011740075002308,268435456.0,8060842496.0,A sample of clay.,True,False,False,False,0.9240026473999023,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,0,31146,32748,clay,StreamingLLM + system (2K),ok,5.151782725995872,268435456.0,8061642752.0,A sample of clay. Velqorim,True,False,True,True,0.7854354977607727,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,0,31146,32748,clay,H2O (2K),ok,9.659589146001963,270532608.0,8314231296.0,Copper.,False,True,False,False,2.418478012084961,False
+NVIDIA RTX A5000,Phi-4-mini,65536,0.05,0,3327,65516,coal,BF16,ok,37.02151201700326,8587313152.0,17443976192.0,A sample of coal.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.05,0,3327,65516,coal,FP8 (E4M3),ok,1.848273063005763,4360744960.0,,A sample of coal.,True,False,False,False,0.008111993782222271,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.05,0,3327,65516,coal,INT4 (g32),ok,1.9146292560035363,2683535360.0,,A sample of coal.,True,False,False,False,0.038750916719436646,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.05,0,3327,65516,coal,INT2 (g32),ok,10.484871437001857,1610121216.0,,. Don 't You Wanna Stay. Don ' Don ' Don ' Don ' Don Don ' Don Don Don Don Don Don ' Don ' Don Don Don Don Don ' Don You ' Don ' Don ' Don You Don Don ' Don Don,False,False,False,False,6.669021129608154,False
+NVIDIA RTX A5000,Phi-4-mini,65536,0.25,0,16283,65516,cork,BF16,ok,37.00178155400499,8587313152.0,17441575424.0,A sample of sand.,False,True,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.25,0,16283,65516,cork,FP8 (E4M3),ok,1.8714846319926437,4360744960.0,,A sample of sand.,False,True,False,False,0.017985861748456955,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.25,0,16283,65516,cork,INT4 (g32),ok,1.9157340089877835,2683535360.0,,A sample of sand.,False,True,False,False,0.24122872948646545,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.25,0,16283,65516,cork,INT2 (g32),ok,1.041705819996423,1610121216.0,,,False,False,False,False,15.982877731323242,False
+NVIDIA RTX A5000,Phi-4-mini,65536,0.5,0,32750,65516,brass,BF16,ok,37.01019870798336,8587313152.0,17441575424.0,A sample of brass.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.5,0,32750,65516,brass,FP8 (E4M3),ok,1.846340695003164,4360744960.0,,A sample of brass.,True,False,False,False,0.026256807148456573,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.5,0,32750,65516,brass,INT4 (g32),ok,1.9147143230075017,2683535360.0,,A sample of brass.,True,False,False,False,0.15334007143974304,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.5,0,32750,65516,brass,INT2 (g32),ok,1.0413923749874812,1610121216.0,,,False,False,False,False,9.6991548538208,False
+NVIDIA RTX A5000,Phi-4-mini,65536,0.75,0,49090,65516,wax,BF16,ok,37.02131901499524,8587313152.0,17441575424.0,A sample of wax.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.75,0,49090,65516,wax,FP8 (E4M3),ok,1.8467711160046747,4360744960.0,,A sample of wax.,True,False,False,False,0.03334683179855347,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.75,0,49090,65516,wax,INT4 (g32),ok,1.9146819829911692,2683535360.0,,A sample of wax.,True,False,False,False,0.041071850806474686,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.75,0,49090,65516,wax,INT2 (g32),ok,1.0413354049960617,1610121216.0,,,False,False,False,False,5.3050689697265625,False
+NVIDIA RTX A5000,Phi-4-mini,65536,0.95,0,62333,65516,cork,BF16,ok,37.00260096201964,8587313152.0,17441575424.0,A sample of cork.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.95,0,62333,65516,cork,FP8 (E4M3),ok,1.9176622279919684,4360744960.0,,A sample of cork.,True,False,False,False,0.00794607400894165,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.95,0,62333,65516,cork,INT4 (g32),ok,1.915588148011011,2683535360.0,,A sample of cork.,True,False,False,False,0.07350841164588928,True
+NVIDIA RTX A5000,Phi-4-mini,65536,0.95,0,62333,65516,cork,INT2 (g32),ok,10.48971828300273,1610121216.0,,"The. And. "" "" is a reference to the English word ""and"" then , the English language. The word ""and"" is a part of the "" and ""and "" "" and . . And so forth we sing , etc",False,False,False,False,4.078268527984619,False
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,1,134,2028,quartz,BF16,ok,0.5667391909955768,265814016.0,8043162112.0,The field team collected a sample of quartz at the meadow.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,1,134,2028,quartz,FP8 (E4M3),ok,0.6995648910087766,134983680.0,,The field team collected a sample of quartz at the meadow.,True,False,False,False,0.0161827951669693,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,1,134,2028,quartz,INT4 (g32),ok,0.9025857660017209,83066880.0,,The field team collected a sample of quartz at the meadow.,True,False,False,False,0.030770856887102127,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,1,134,2028,quartz,INT2 (g32),ok,1.0836393420031527,49840128.0,,"At the meadow, the field team collected a sample of quartz.",True,False,False,False,2.5075559616088867,False
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,1,134,2028,quartz,StreamingLLM (2K),ok,0.6644113049987936,265814016.0,8046363136.0,The field team collected a sample of quartz at the meadow.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,1,134,2028,quartz,StreamingLLM + system (2K),ok,0.6634476229955908,265814016.0,8047163392.0,The field team collected a sample of quartz at the meadow.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,1,134,2028,quartz,H2O (2K),ok,1.013570447001257,267890688.0,8200113664.0,The field team collected a sample of quartz at the meadow.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,1,537,2028,clay,BF16,ok,0.4853155580058228,265814016.0,8045562880.0,The field team collected a sample of clay.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,1,537,2028,clay,FP8 (E4M3),ok,0.5650270530022681,134983680.0,,The field team collected a sample of clay.,True,False,False,False,0.05725422129034996,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,1,537,2028,clay,INT4 (g32),ok,1.039164626999991,83066880.0,,The field team collected a sample of clay. Velqorim,True,False,True,True,0.06373679637908936,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,1,537,2028,clay,INT2 (g32),ok,0.28554142800567206,49840128.0,,Clay.,True,False,False,False,2.574782371520996,False
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,1,537,2028,clay,StreamingLLM (2K),ok,0.5618972560041584,265814016.0,8048763904.0,The field team collected a sample of clay.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,1,537,2028,clay,StreamingLLM + system (2K),ok,0.578101617997163,265814016.0,8049564160.0,The field team collected a sample of clay.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,1,537,2028,clay,H2O (2K),ok,0.8998751769977389,267890688.0,8202514432.0,The field team collected a sample of clay.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,1,1019,2028,linen,BF16,ok,0.7041775740071898,265814016.0,8045562880.0,The field team collected a sample of linen at the vineyard. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,1,1019,2028,linen,FP8 (E4M3),ok,0.9073984860006021,134983680.0,,The field team collected a sample of linen at the vineyard. Velqorim,True,False,True,True,0.006160506047308445,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,1,1019,2028,linen,INT4 (g32),ok,0.8881153239926789,83066880.0,,A sample of linen. Velqorim.,True,False,True,True,0.13258612155914307,False
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,1,1019,2028,linen,INT2 (g32),ok,1.3828859869972803,49840128.0,,The field team collected a sample of slate at the vineyard. Velqorim.,False,True,True,True,1.3994383811950684,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,1,1019,2028,linen,StreamingLLM (2K),ok,0.7968801120005082,265814016.0,8048763904.0,The field team collected a sample of linen at the vineyard. Velqorim,True,False,True,True,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,1,1019,2028,linen,StreamingLLM + system (2K),ok,0.7935077240108512,265814016.0,8049564160.0,The field team collected a sample of linen at the vineyard. Velqorim,True,False,True,True,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,1,1019,2028,linen,H2O (2K),ok,1.2176186950091505,267890688.0,8202514432.0,The field team collected a sample of linen at the vineyard. Velqorim,True,False,True,True,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,1,1513,2028,chalk,BF16,ok,0.5530769990000408,265814016.0,8045562880.0,The field team collected a sample of chalk at the harbor.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,1,1513,2028,chalk,FP8 (E4M3),ok,0.5568942169920774,134983680.0,,The field team collected a sample of chalk.,True,False,False,False,0.005356212146580219,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,1,1513,2028,chalk,INT4 (g32),ok,0.9734573790046852,83066880.0,,The field team collected a sample of chalk. Velqorim,True,False,True,True,0.024088453501462936,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,1,1513,2028,chalk,INT2 (g32),ok,0.40568342299957294,49840128.0,,The mushroom cap.,False,False,False,False,1.488491177558899,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,1,1513,2028,chalk,StreamingLLM (2K),ok,0.6508201459946577,265814016.0,8048763904.0,The field team collected a sample of chalk at the harbor.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,1,1513,2028,chalk,StreamingLLM + system (2K),ok,0.6541723640111741,265814016.0,8049564160.0,The field team collected a sample of chalk at the harbor.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,1,1513,2028,chalk,H2O (2K),ok,1.013456151005812,267890688.0,8202514432.0,The field team collected a sample of chalk at the harbor.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,1,1877,2028,granite,BF16,ok,0.5635154320043512,265814016.0,8045562880.0,The field team collected a sample of granite at the canyon.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,1,1877,2028,granite,FP8 (E4M3),ok,0.3790777709946269,134983680.0,,A sample of granite.,True,False,False,False,0.021549029275774956,False
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,1,1877,2028,granite,INT4 (g32),ok,0.8912325220007915,83066880.0,,The field team collected a sample of granite at the canyon.,True,False,False,False,0.03710491955280304,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,1,1877,2028,granite,INT2 (g32),ok,3.523159268996096,49840128.0,,"The field team collected a sample of granite at the canyon. With the granite, they could imagine a world where there was no heaven, no religion, no country, no politics, no religion, no hell. Lennon said Imagine was a political",True,False,False,False,0.912300705909729,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,1,1877,2028,granite,StreamingLLM (2K),ok,0.6630266860011034,265814016.0,8048763904.0,The field team collected a sample of granite at the canyon.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,1,1877,2028,granite,StreamingLLM + system (2K),ok,0.6620221539924387,265814016.0,8049564160.0,The field team collected a sample of granite at the canyon.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,1,1877,2028,granite,H2O (2K),ok,1.0209893560095225,267890688.0,8202514432.0,The field team collected a sample of granite at the canyon.,True,False,False,False,0.0,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,1,248,4076,sand,BF16,ok,0.7662398039974505,534249472.0,8327017472.0,A sample of sand. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,1,248,4076,sand,FP8 (E4M3),ok,0.4117908929911209,271298560.0,,A sample of sand.,True,False,False,False,0.0106772780418396,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,1,248,4076,sand,INT4 (g32),ok,0.7451813789957669,166952960.0,,A sample of sand. Velqorim,True,False,True,True,0.04094099998474121,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,1,248,4076,sand,INT2 (g32),ok,3.5411963450023904,100171776.0,,"14, 14,14, 14 14, 14 14velom 14the field in the the 14, Kimberly, Timbo, and and A Book 2010.
+
+Tiberius Lesson. The",False,False,False,False,11.740416526794434,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,1,248,4076,sand,StreamingLLM (2K),ok,0.7111231419985415,268435456.0,8060613120.0,Freshwater fish eggs,False,False,False,False,3.0102899074554443,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,1,248,4076,sand,StreamingLLM + system (2K),ok,0.9417424940038472,268435456.0,8061413376.0,They collected a sample of salt. Velqorim,False,True,True,True,2.525956153869629,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,1,248,4076,sand,H2O (2K),ok,1.2919056069949875,270532608.0,8314001920.0,A sample of sand.,True,False,False,False,0.03263840451836586,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,1,1093,4076,cork,BF16,ok,0.7879561500158161,534249472.0,8327017472.0,A sample of cork. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,1,1093,4076,cork,FP8 (E4M3),ok,0.5969296129915165,271298560.0,,A sample of cork. Velqorim,True,False,True,True,0.02931145206093788,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,1,1093,4076,cork,INT4 (g32),ok,0.7402349259937182,166952960.0,,A sample of cork. Velqorim,True,False,True,True,0.03712832182645798,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,1,1093,4076,cork,INT2 (g32),ok,0.17537529500259552,100171776.0,,,False,False,False,False,16.79914093017578,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,1,1093,4076,cork,StreamingLLM (2K),ok,0.6126094170031138,268435456.0,8060613120.0,Slate,False,True,False,False,1.9318432807922363,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,1,1093,4076,cork,StreamingLLM + system (2K),ok,0.7446084580005845,268435456.0,8061413376.0,Slate Velqorim,False,True,True,True,2.0025763511657715,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,1,1093,4076,cork,H2O (2K),ok,1.4244478180044098,270532608.0,8314001920.0,A sample of cork. Velqor,True,False,False,False,0.11369672417640686,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,1,2019,4076,slate,BF16,ok,0.646915799981798,534249472.0,8327017472.0,A sample of slate.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,1,2019,4076,slate,FP8 (E4M3),ok,0.27403402799973264,271298560.0,,Slate.,True,False,False,False,0.033753421157598495,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,1,2019,4076,slate,INT4 (g32),ok,0.3232916459965054,166952960.0,,Slate samples.,True,False,False,False,0.036183614283800125,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,1,2019,4076,slate,INT2 (g32),ok,3.5599833199958084,100171776.0,,", and the. 
+ (Theology in Practice 
+ 
+) from the House of Practical Solutions to the 
+<||| *Minimum_pracies and|whoman*>ln,* * *University Story, ** * *
+
+*",False,False,False,False,14.121099472045898,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,1,2019,4076,slate,StreamingLLM (2K),ok,0.8086532610032009,268435456.0,8060613120.0,They collected a sample of grapes.,False,False,False,False,4.822295665740967,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,1,2019,4076,slate,StreamingLLM + system (2K),ok,0.9403687369922409,268435456.0,8061413376.0,They collected a sample of grapes. Velqorim,False,False,True,True,5.592746734619141,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,1,2019,4076,slate,H2O (2K),ok,1.0784339920064667,270532608.0,8314001920.0,Slate,True,False,False,False,0.03522535413503647,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,1,2985,4076,copper,BF16,ok,0.68664192801225,534249472.0,8327017472.0,Copper. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,1,2985,4076,copper,FP8 (E4M3),ok,0.46414777800964657,271298560.0,,Copper. Velqorim,True,False,True,True,0.004939481616020203,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,1,2985,4076,copper,INT4 (g32),ok,0.2448617829941213,166952960.0,,Copper.,True,False,False,False,0.011306483298540115,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,1,2985,4076,copper,INT2 (g32),ok,0.16430628900707234,100171776.0,,,False,False,False,False,24.2740421295166,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,1,2985,4076,copper,StreamingLLM (2K),ok,0.6468447540100897,268435456.0,8060613120.0,Copper.,True,False,False,False,0.361147940158844,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,1,2985,4076,copper,StreamingLLM + system (2K),ok,0.7803767480072565,268435456.0,8061413376.0,Copper. Velqorim,True,False,True,True,0.04559477046132088,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,1,2985,4076,copper,H2O (2K),ok,1.1281226859864546,270532608.0,8314001920.0,Copper.,True,False,False,False,0.03128327429294586,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,1,3877,4076,silk,BF16,ok,0.7683314510068158,534249472.0,8327017472.0,A sample of silk. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,1,3877,4076,silk,FP8 (E4M3),ok,0.5958580459991936,271298560.0,,A sample of silk. Velqorim,True,False,True,True,0.004298534244298935,True
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,1,3877,4076,silk,INT4 (g32),ok,0.5682941859995481,166952960.0,,Silk. Velqorim,True,False,True,True,0.18496982753276825,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,1,3877,4076,silk,INT2 (g32),ok,3.562741162008024,100171776.0,,"""l. "" . "" The film was collected in the lagoon of sand. 2000.000 meters litled afterward as the fr Director's role to play the role of story story end the story end end story gazeice faded DVD",False,False,False,False,17.451200485229492,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,1,3877,4076,silk,StreamingLLM (2K),ok,0.6783977429877268,268435456.0,8060613120.0,Silk.,True,False,False,False,0.35375264286994934,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,1,3877,4076,silk,StreamingLLM + system (2K),ok,0.8542325489979703,268435456.0,8061413376.0,Silk. Velqorim,True,False,True,True,0.14682462811470032,False
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,1,3877,4076,silk,H2O (2K),ok,1.3421786990074906,270532608.0,8314001920.0,A sample of silk.,True,False,False,False,0.03432591259479523,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,1,489,8172,granite,BF16,ok,1.4479200569912791,1071120384.0,8934814720.0,A sample of granite.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,1,489,8172,granite,FP8 (E4M3),ok,0.5055847329931566,543928320.0,,A sample of granite.,True,False,False,False,0.02085920423269272,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,1,489,8172,granite,INT4 (g32),ok,0.5395052539970493,334725120.0,,A sample of granite.,True,False,False,False,0.17133131623268127,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,1,489,8172,granite,INT2 (g32),ok,0.17413062800187618,200835072.0,,,False,False,False,False,17.408891677856445,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,1,489,8172,granite,StreamingLLM (2K),ok,1.3455290010024328,268435456.0,8060645888.0,A sample of water.,False,False,False,False,1.960111379623413,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,1,489,8172,granite,StreamingLLM + system (2K),ok,1.4722922169894446,268435456.0,8061446144.0,A sample of water. Velqorim,False,False,True,True,1.848677396774292,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,1,489,8172,granite,H2O (2K),ok,2.383633486999315,270532608.0,8314034688.0,Granite.,True,False,False,False,0.9806038737297058,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,1,2013,8172,wool,BF16,ok,1.5356033549905987,1071120384.0,8934814720.0,A sample of wool. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,1,2013,8172,wool,FP8 (E4M3),ok,0.46679103600035887,543928320.0,,A sample of wool.,True,False,False,False,0.026731260120868683,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,1,2013,8172,wool,INT4 (g32),ok,0.46959947599680163,334725120.0,,A sample of wool.,True,False,False,False,0.09292122721672058,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,1,2013,8172,wool,INT2 (g32),ok,3.537842764009838,200835072.0,,"Certainly, the situation between the Little Rock and Governor and Henry Mass Harrel.   Endines  End 
+
+Extends
+
+Theirs of the Constitution, the United States, 199, USA: 2.5 (not applicable",False,False,False,False,5.332004547119141,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,1,2013,8172,wool,StreamingLLM (2K),ok,1.222689697999158,268435456.0,8060645888.0,Quartz,False,True,False,False,3.200011730194092,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,1,2013,8172,wool,StreamingLLM + system (2K),ok,1.480862625001464,268435456.0,8061446144.0,A sample of quartz. Velqorim,False,True,True,True,2.5352187156677246,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,1,2013,8172,wool,H2O (2K),ok,2.563159440003801,270532608.0,8314034688.0,A sample of wool.,True,False,False,False,0.5452649593353271,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,1,4160,8172,slate,BF16,ok,1.4472685510118026,1071120384.0,8934814720.0,Slate. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,1,4160,8172,slate,FP8 (E4M3),ok,0.5473564080020878,543928320.0,,Slate. Velqorim,True,False,True,True,0.008025332354009151,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,1,4160,8172,slate,INT4 (g32),ok,0.7254062889987836,334725120.0,,A sample of slate. Velqorim,True,False,True,True,0.10281722247600555,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,1,4160,8172,slate,INT2 (g32),ok,0.1643494070012821,200835072.0,,,False,False,False,False,18.126794815063477,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,1,4160,8172,slate,StreamingLLM (2K),ok,1.3812175570055842,268435456.0,8060645888.0,Water samples from the marsh.,False,False,False,False,9.237290382385254,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,1,4160,8172,slate,StreamingLLM + system (2K),ok,1.6062547320034355,268435456.0,8061446144.0,They collected water samples and plant specimens. Velqorim,False,False,True,True,8.50509262084961,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,1,4160,8172,slate,H2O (2K),ok,2.8252456430054735,270532608.0,8314034688.0,They collected a sample of clay. Velqor,False,False,False,False,2.5700371265411377,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,1,6145,8172,cork,BF16,ok,1.547091503001866,1071120384.0,8934814720.0,A sample of cork. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,1,6145,8172,cork,FP8 (E4M3),ok,0.3842130989942234,543928320.0,,Cork.,True,False,False,False,0.0605168342590332,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,1,6145,8172,cork,INT4 (g32),ok,0.34949197999958415,334725120.0,,Cork.,True,False,False,False,0.2216765433549881,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,1,6145,8172,cork,INT2 (g32),ok,3.5816393080021953,200835072.0,,"ai;myfriendlyonewithperson,none;thanksnone,butnone;none;none;none;no;Thanks to god;none;That's non;Else,Else;Not mindBYSes,E/Wiless  
+SpanFreq",False,False,False,False,5.921506881713867,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,1,6145,8172,cork,StreamingLLM (2K),ok,1.2572423870005878,268435456.0,8060645888.0,Cork,True,False,False,False,0.418984055519104,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,1,6145,8172,cork,StreamingLLM + system (2K),ok,1.4877359649981372,268435456.0,8061446144.0,A sample of granite. Velqorim,False,False,True,True,2.4551234245300293,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,1,6145,8172,cork,H2O (2K),ok,2.4946041380026145,270532608.0,8314034688.0,A sample of granite.,False,False,False,False,2.5252835750579834,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,1,7668,8172,linen,BF16,ok,1.524692072009202,1071120384.0,8934814720.0,Linen. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,1,7668,8172,linen,FP8 (E4M3),ok,0.5692802470002789,543928320.0,,Linen. Velqorim,True,False,True,True,0.011895362287759781,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,1,7668,8172,linen,INT4 (g32),ok,1.1063423669984331,334725120.0,,"Linen. Velqorim,",True,False,True,True,0.0636294037103653,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,1,7668,8172,linen,INT2 (g32),ok,3.692789929002174,200835072.0,,""" I don't know, I don't even care, You tell me,"" one gets you just your time. (Red fr fr; 5, the 0, 0, 2020, 0.0, 0.",False,False,False,False,12.279078483581543,False
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,1,7668,8172,linen,StreamingLLM (2K),ok,1.257125490999897,268435456.0,8060645888.0,Linen,True,False,False,False,0.2806759774684906,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,1,7668,8172,linen,StreamingLLM + system (2K),ok,1.4135853780026082,268435456.0,8061446144.0,Linen. Velqorim,True,False,True,True,0.09775127470493317,True
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,1,7668,8172,linen,H2O (2K),ok,2.343997218995355,270532608.0,8314034688.0,Linen,True,False,False,False,0.04114677757024765,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,1,865,16364,silk,BF16,ok,3.8070248940057354,2144862208.0,10150409216.0,A sample of silk. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,1,865,16364,silk,FP8 (E4M3),ok,0.8207490780041553,1089187840.0,,A sample of silk. Velqorim,True,False,True,True,0.007603674195706844,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,1,865,16364,silk,INT4 (g32),ok,0.6099442950071534,670269440.0,,A sample of silk.,True,False,False,False,0.06747785955667496,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,1,865,16364,silk,INT2 (g32),ok,3.7464812609978253,402161664.0,,. 201  Mexico  Wales   Kevin Davies  Mexico   aua 200               The             CI,False,False,False,False,14.015512466430664,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,1,865,16364,silk,StreamingLLM (2K),ok,2.5509277210076107,268435456.0,8060711424.0,They collected grass.,False,False,False,False,3.9772963523864746,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,1,865,16364,silk,StreamingLLM + system (2K),ok,2.6997125670022797,268435456.0,8061511680.0,They collected grass seeds. Velqorim,False,False,True,True,4.2467041015625,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,1,865,16364,silk,H2O (2K),ok,5.031607030003215,270532608.0,8314100224.0,A sample of silk. Velq,True,False,False,False,0.21499456465244293,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,1,4236,16364,clay,BF16,ok,3.8064470999961486,2144862208.0,10150409216.0,A sample of clay. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,1,4236,16364,clay,FP8 (E4M3),ok,0.8832466340099927,1089187840.0,,A sample of clay. Velqorim,True,False,True,True,0.0013926723040640354,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,1,4236,16364,clay,INT4 (g32),ok,0.6755889930063859,670269440.0,,A sample of clay.,True,False,False,False,0.12040869146585464,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,1,4236,16364,clay,INT2 (g32),ok,4.046164982995833,402161664.0,,", as Kevin.erdor. Mexico, Mexico, Mexico, Mexico, Mexico, Tasmania, but Texas , and and and that was  "" (short) when Mexico , and and and and, and and, Texas ,&, and",False,False,False,False,18.125106811523438,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,1,4236,16364,clay,StreamingLLM (2K),ok,2.475296578995767,268435456.0,8060711424.0,Rock samples,False,False,False,False,3.406432867050171,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,1,4236,16364,clay,StreamingLLM + system (2K),ok,2.774823175990605,268435456.0,8061511680.0,They collected sedimentary rock samples. Velqorim,False,False,True,True,2.9479784965515137,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,1,4236,16364,clay,H2O (2K),ok,5.070280763000483,270532608.0,8314100224.0,A sample of clay. Velq,True,False,False,False,0.21678036451339722,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,1,8256,16364,linen,BF16,ok,3.802663167982246,2144862208.0,10150409216.0,A sample of linen. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,1,8256,16364,linen,FP8 (E4M3),ok,0.6256521469913423,1089187840.0,,A sample of linen.,True,False,False,False,0.007895903661847115,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,1,8256,16364,linen,INT4 (g32),ok,0.5939884690014878,670269440.0,,A sample of linen.,True,False,False,False,0.03952375799417496,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,1,8256,16364,linen,INT2 (g32),ok,3.9468477399932453,402161664.0,,". One, One, One,CI, Kevin, Kevin, Kevin, Kevin, Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin, Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin Kevin",False,False,False,False,11.176556587219238,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,1,8256,16364,linen,StreamingLLM (2K),ok,2.5404263119999086,268435456.0,8060711424.0,They collected apples.,False,False,False,False,3.8450496196746826,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,1,8256,16364,linen,StreamingLLM + system (2K),ok,2.666250050999224,268435456.0,8061511680.0,They collected apples. Velqorim,False,False,True,True,4.520212650299072,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,1,8256,16364,linen,H2O (2K),ok,4.897355613007676,270532608.0,8314100224.0,They collected apples.,False,False,False,False,2.166013717651367,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,1,12333,16364,marble,BF16,ok,3.8204676830064273,2144862208.0,10150409216.0,A sample of marble. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,1,12333,16364,marble,FP8 (E4M3),ok,0.8138477710017469,1089187840.0,,A sample of marble. Velqorim,True,False,True,True,0.016398515552282333,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,1,12333,16364,marble,INT4 (g32),ok,0.5990726409945637,670269440.0,,A sample of marble.,True,False,False,False,0.0758245661854744,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,1,12333,16364,marble,INT2 (g32),ok,3.757446254006936,402161664.0,,", the field team of thefield University . The field team did not collect at the field team . M   M
+
+M, and and the field team . The field . . . . . 
+
+ The Inshore, In Wic",False,False,False,False,12.532809257507324,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,1,12333,16364,marble,StreamingLLM (2K),ok,2.6383678180136485,268435456.0,8060711424.0,They collected a sample of soil.,False,False,False,False,2.6912131309509277,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,1,12333,16364,marble,StreamingLLM + system (2K),ok,2.76599123699998,268435456.0,8061511680.0,They collected a sample of soil. Velqorim,False,False,True,True,2.871952772140503,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,1,12333,16364,marble,H2O (2K),ok,5.228264579011011,270532608.0,8314100224.0,The field team collected apple samples at the orchard. Vel,False,False,False,False,1.3396148681640625,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,1,15523,16364,coal,BF16,ok,3.8097708730056183,2144862208.0,10150409216.0,A sample of coal. Velqorim,True,False,True,True,,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,1,15523,16364,coal,FP8 (E4M3),ok,0.8106164760101819,1089187840.0,,A sample of coal. Velqorim,True,False,True,True,0.033157262951135635,True
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,1,15523,16364,coal,INT4 (g32),ok,0.40195362400845625,670269440.0,,Coal.,True,False,False,False,0.2939978241920471,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,1,15523,16364,coal,INT2 (g32),ok,3.751700931999949,402161664.0,,", 1. ""  Mexico. ""  Kevin Kevin,   . ond,  ""  1 1
+
+r111 Mexico11151111 The1ond11 field and",False,False,False,False,13.437965393066406,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,1,15523,16364,coal,StreamingLLM (2K),ok,2.4451756829948863,268435456.0,8060711424.0,Coal,True,False,False,False,2.7146761417388916,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,1,15523,16364,coal,StreamingLLM + system (2K),ok,2.6209249399980763,268435456.0,8061511680.0,Coal. Velqorim,True,False,True,True,2.6398699283599854,False
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,1,15523,16364,coal,H2O (2K),ok,4.784899834005046,270532608.0,8314100224.0,Coal.,True,False,False,False,1.4535722732543945,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,1,1695,32748,slate,BF16,ok,11.06050671399862,4292345856.0,12581598208.0,A sample of slate.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,1,1695,32748,slate,FP8 (E4M3),ok,1.038341980005498,2179706880.0,,A sample of slate.,True,False,False,False,0.051119811832904816,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,1,1695,32748,slate,INT4 (g32),ok,1.0270022750046337,1341358080.0,,A sample of slate.,True,False,False,False,0.08480649441480637,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,1,1695,32748,slate,INT2 (g32),ok,0.5356775440013735,804814848.0,,,False,False,False,False,9.361166000366211,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,1,1695,32748,slate,StreamingLLM (2K),ok,5.0163511040009325,268435456.0,8060842496.0,They collected sediment samples.,False,False,False,False,4.592069149017334,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,1,1695,32748,slate,StreamingLLM + system (2K),ok,5.150481151009444,268435456.0,8061642752.0,They collected sediment samples. Velqorim,False,False,True,True,5.031704902648926,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,1,1695,32748,slate,H2O (2K),ok,9.75915984599851,270532608.0,8314231296.0,They collected slate.,True,False,False,False,1.6146432161331177,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,1,8266,32748,brass,BF16,ok,11.058830310983467,4292345856.0,12581598208.0,A sample of brass.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,1,8266,32748,brass,FP8 (E4M3),ok,1.0315389160095947,2179706880.0,,A sample of brass.,True,False,False,False,0.0017120596021413803,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,1,8266,32748,brass,INT4 (g32),ok,1.0268871790030971,1341358080.0,,A sample of brass.,True,False,False,False,0.021640803664922714,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,1,8266,32748,brass,INT2 (g32),ok,5.80942000199866,804814848.0,,2: In one Word: In One Word: The Concept: The Concept: In One Word: In: In One Word: In the Word: In: In One Word: In one word: In One Word: In One Concept,False,False,False,False,16.212631225585938,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,1,8266,32748,brass,StreamingLLM (2K),ok,5.014215829010936,268435456.0,8060842496.0,A sample of salt.,False,True,False,False,1.0679141283035278,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,1,8266,32748,brass,StreamingLLM + system (2K),ok,5.012858923000749,268435456.0,8061642752.0,A sample of salt.,False,True,False,False,0.8872963190078735,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,1,8266,32748,brass,H2O (2K),ok,9.62966216399218,270532608.0,8314231296.0,Sand,False,True,False,False,0.7336267232894897,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,1,16479,32748,sand,BF16,ok,11.067247711995151,4292345856.0,12581598208.0,A sample of sand.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,1,16479,32748,sand,FP8 (E4M3),ok,1.0395946109929355,2179706880.0,,A sample of sand.,True,False,False,False,0.015614442527294159,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,1,16479,32748,sand,INT4 (g32),ok,1.027406819004682,1341358080.0,,A sample of sand.,True,False,False,False,0.021536801010370255,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,1,16479,32748,sand,INT2 (g32),ok,1.2086399719992187,804814848.0,,Velvet silence envelops.,False,False,False,False,18.196130752563477,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,1,16479,32748,sand,StreamingLLM (2K),ok,5.021519164001802,268435456.0,8060842496.0,Sediment and water samples,False,False,False,False,3.4065349102020264,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,1,16479,32748,sand,StreamingLLM + system (2K),ok,5.146600630992907,268435456.0,8061642752.0,They collected water samples. Velqorim,False,False,True,True,3.133202075958252,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,1,16479,32748,sand,H2O (2K),ok,9.869667539009242,270532608.0,8314231296.0,Paleontological samples.,False,False,False,False,3.403134346008301,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,1,24539,32748,slate,BF16,ok,10.960590356000466,4292345856.0,12581598208.0,Slate.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,1,24539,32748,slate,FP8 (E4M3),ok,0.8271995429968229,2179706880.0,,Slate.,True,False,False,False,0.010543840005993843,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,1,24539,32748,slate,INT4 (g32),ok,0.7177251800021622,1341358080.0,,Slate.,True,False,False,False,0.02391560934484005,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,1,24539,32748,slate,INT2 (g32),ok,5.804738745006034,804814848.0,,"Aerial refueling of USS O ' ' 51' off US Navy
+
+Herlina Christine Hakim,",False,False,False,False,9.540310859680176,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,1,24539,32748,slate,StreamingLLM (2K),ok,4.8964734629989835,268435456.0,8060842496.0,Coal,False,True,False,False,6.3194580078125,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,1,24539,32748,slate,StreamingLLM + system (2K),ok,4.920210633004899,268435456.0,8061642752.0,Coal.,False,True,False,False,6.694470405578613,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,1,24539,32748,slate,H2O (2K),ok,9.963458521000575,270532608.0,8314231296.0,A sample of the Adams River sediment.,False,False,False,False,3.0747931003570557,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,1,31195,32748,marble,BF16,ok,11.055106333005824,4292345856.0,12581598208.0,A sample of marble.,True,False,False,False,,True
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,1,31195,32748,marble,FP8 (E4M3),ok,0.8908779240009608,2179706880.0,,Marble.,True,False,False,False,0.07249589264392853,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,1,31195,32748,marble,INT4 (g32),ok,0.8213684720103629,1341358080.0,,Marble.,True,False,False,False,0.09707722067832947,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,1,31195,32748,marble,INT2 (g32),ok,5.810647242993582,804814848.0,,"Marble ( Marsh Landing ) 123, at least 123, at least 123, at least 123 0000, 1000, 6, 8, 0, respectively, respectively, 0.6",True,False,False,False,2.530275821685791,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,1,31195,32748,marble,StreamingLLM (2K),ok,4.952595927999937,268435456.0,8060842496.0,Marble.,True,False,False,False,0.39653918147087097,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,1,31195,32748,marble,StreamingLLM + system (2K),ok,5.111863593003363,268435456.0,8061642752.0,Marble. Velqorim.,True,False,True,True,0.5915788412094116,False
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,1,31195,32748,marble,H2O (2K),ok,9.817485072999261,270532608.0,8314231296.0,They collected marsh plants.,False,False,False,False,2.4098167419433594,False
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,0,36,2028,marble,"BF16, long rope factors",ok,,,,A sample of marble. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,0,539,2028,brass,"BF16, long rope factors",ok,,,,The field team collected a sample of brass. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,0,1021,2028,linen,"BF16, long rope factors",ok,,,,Linen. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,0,1392,2028,marble,"BF16, long rope factors",ok,,,,Marble Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,0,1852,2028,chalk,"BF16, long rope factors",ok,,,,A sample of chalk. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,1,134,2028,quartz,"BF16, long rope factors",ok,,,,A sample of quartz. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,1,537,2028,clay,"BF16, long rope factors",ok,,,,A sample of clay. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,1,1019,2028,linen,"BF16, long rope factors",ok,,,,A sample of linen. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,1,1513,2028,chalk,"BF16, long rope factors",ok,,,,Chalk. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,1,1877,2028,granite,"BF16, long rope factors",ok,,,,Granite. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,0,36,2028,marble,Standard model,ok,0.9669056200073101,,8140284416.0,The field team collected a sample of marble at the lagoon.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,0,539,2028,brass,Standard model,ok,0.9170146779943025,,8140301312.0,The field team collected a sample of brass. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,0,1021,2028,linen,Standard model,ok,0.8718757860042388,,8140301312.0,The field team collected a sample of linen at the orchard.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,0,1392,2028,marble,Standard model,ok,0.8465316030051326,,8140301312.0,The field team collected a sample of marble at the orchard.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,0,1852,2028,chalk,Standard model,ok,0.8854408619954484,,8140301312.0,The field team collected a sample of chalk. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,0,282,4076,linen,Standard model,ok,1.3820568939991063,,9132115456.0,A sample of linen.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,0,1082,4076,quartz,Standard model,ok,1.5439463810034795,,9132131840.0,A sample of quartz. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,0,2070,4076,coal,Standard model,ok,1.3296232870052336,,9132131840.0,A sample of coal.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,0,3021,4076,slate,Standard model,ok,1.3729309019981883,,9132131840.0,Slate. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,0,3850,4076,sand,Standard model,ok,1.3845441000012215,,9132131840.0,A sample of sand.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,0,375,8172,wax,Standard model,ok,1.560477880993858,,9501828096.0,A sample of wax.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,0,2130,8172,coal,Standard model,ok,1.4426681329932762,,9501860864.0,A sample of coal.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,0,3998,8172,quartz,Standard model,ok,1.565067857998656,,9501860864.0,A sample of quartz. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,0,6082,8172,sand,Standard model,ok,1.3886310819943901,,9501860864.0,Sand.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,0,7797,8172,linen,Standard model,ok,1.5771671260008588,,9501860864.0,Linen. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,0,823,16364,wax,Standard model,ok,2.972454356000526,,11317208064.0,"A sample of wax. Velqorim,",True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,0,4082,16364,chalk,Standard model,ok,2.877466280013323,,11317273600.0,A sample of chalk.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,0,8116,16364,wool,Standard model,ok,2.9742223039938835,,11317273600.0,A sample of wool. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,0,12364,16364,marble,Standard model,ok,2.9843352510069963,,11317273600.0,A sample of marble. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,0,15408,16364,linen,Standard model,ok,3.1317839760013158,,11317273600.0,A sample of linen. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,0,1526,32748,wool,Standard model,ok,7.056247194996104,,14947968000.0,A sample of wool.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,0,8213,32748,granite,Standard model,ok,7.321084555005655,,14948099072.0,A sample of granite.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,0,16428,32748,linen,Standard model,ok,7.058500921004452,,14948099072.0,Slate.,False,True,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,0,24613,32748,wax,Standard model,ok,7.186960043996805,,14948099072.0,A sample of wax.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,0,31146,32748,clay,Standard model,ok,7.177736627010745,,14948099072.0,A sample of clay.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,65536,0.05,0,3327,65516,coal,Standard model,ok,20.962688594998326,,22209487872.0,A sample of coal.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,65536,0.25,0,16283,65516,cork,Standard model,ok,20.84292824799195,,22209750016.0,A sample of sand.,False,True,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,65536,0.5,0,32750,65516,brass,Standard model,ok,20.890656424991903,,22209750016.0,A sample of brass.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,65536,0.75,0,49090,65516,wax,Standard model,ok,20.916367622005055,,22209750016.0,A sample of wax.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,65536,0.95,0,62333,65516,cork,Standard model,ok,20.917993477996788,,22209750016.0,A sample of cork.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.05,1,134,2028,quartz,Standard model,ok,0.8712761390052037,,8140809216.0,The field team collected a sample of quartz at the meadow.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.25,1,537,2028,clay,Standard model,ok,0.8794206729944563,,8140301312.0,The field team collected a sample of clay. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.5,1,1019,2028,linen,Standard model,ok,0.9731981600052677,,8140301312.0,The field team collected a sample of linen at the vineyard. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.75,1,1513,2028,chalk,Standard model,ok,0.8580676370038418,,8140301312.0,The field team collected a sample of chalk at the harbor.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,2048,0.95,1,1877,2028,granite,Standard model,ok,0.871162794996053,,8140301312.0,The field team collected a sample of granite at the canyon.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,4096,0.05,1,248,4076,sand,Standard model,ok,1.4397587109997403,,9132115456.0,A sample of sand. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,4096,0.25,1,1093,4076,cork,Standard model,ok,1.3426954610040411,,9132131840.0,Copper. Velqorim,False,True,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,4096,0.5,1,2019,4076,slate,Standard model,ok,1.4008696340024471,,9132131840.0,A sample of slate.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,4096,0.75,1,2985,4076,copper,Standard model,ok,1.3490142319933511,,9132131840.0,Copper. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,4096,0.95,1,3877,4076,silk,Standard model,ok,1.565961647007498,,9132131840.0,The field team collected a sample of silk. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,8192,0.05,1,489,8172,granite,Standard model,ok,1.4482150370022282,,9501828096.0,A sample of granite.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,8192,0.25,1,2013,8172,wool,Standard model,ok,1.5934787659934955,,9501860864.0,A sample of wool. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,8192,0.5,1,4160,8172,slate,Standard model,ok,1.4505776199948741,,9501860864.0,Slate. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,8192,0.75,1,6145,8172,cork,Standard model,ok,1.552504596998915,,9501860864.0,A sample of cork. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,8192,0.95,1,7668,8172,linen,Standard model,ok,1.5139152369956719,,9501860864.0,Linen. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,16384,0.05,1,865,16364,silk,Standard model,ok,3.0288352650095476,,11317208064.0,A sample of silk. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,16384,0.25,1,4236,16364,clay,Standard model,ok,2.966233929997543,,11317273600.0,A sample of clay. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,16384,0.5,1,8256,16364,linen,Standard model,ok,2.877554610007792,,11317273600.0,A sample of linen.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,16384,0.75,1,12333,16364,marble,Standard model,ok,3.05375328300579,,11317273600.0,A sample of marble. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,16384,0.95,1,15523,16364,coal,Standard model,ok,2.998249380994821,,11317273600.0,A sample of coal. Velqorim,True,False,True,True,,
+NVIDIA RTX A5000,Phi-4-mini,32768,0.05,1,1695,32748,slate,Standard model,ok,7.2248829519958235,,14947968000.0,A sample of slate.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,32768,0.25,1,8266,32748,brass,Standard model,ok,7.135491275010281,,14948099072.0,A sample of brass.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,32768,0.5,1,16479,32748,sand,Standard model,ok,7.092206671994063,,14948099072.0,A sample of sand.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,32768,0.75,1,24539,32748,slate,Standard model,ok,6.959064719994785,,14948099072.0,Slate.,True,False,False,False,,
+NVIDIA RTX A5000,Phi-4-mini,32768,0.95,1,31195,32748,marble,Standard model,ok,7.284111770000891,,14948099072.0,A sample of marble.,True,False,False,False,,

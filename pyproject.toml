@@ -1,0 +1,30 @@
+[project]
+name = "ece226-kv-cache"
+version = "0.1.0"
+description = "KV-cache memory and compression experiments (MHA/GQA/MQA, quantized and evicted caches) on an NVIDIA RTX A5000"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = [
+    "torch==2.14.1",          # CUDA 12.6 build, from the PyTorch index below
+    "transformers==5.24.1",   # models take the cache as `cache=`; Phi-3 / Phi-4-mini supported natively
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "matplotlib==3.11.2",
+    "ipykernel==7.4.0",       # the notebook's Jupyter kernel
+    "papermill==2.7.0",       # runs the notebook headless on the server
+    "datasets==5.2.0",        # WikiText-2: running text and haystacks for Experiment 2
+]
+
+[tool.uv]
+package = false                # an environment for the notebook, not an installable package
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]    # the A5000 server
+
+# PyTorch's CUDA 12.6 build runs on NVIDIA drivers from 525 up; the default PyPI wheel is built
+# for a newer CUDA and needs a much newer driver.
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
