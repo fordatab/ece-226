@@ -1,0 +1,11 @@
+model,cache,effective_window
+Llama-3.2-1B,BF16,128K+
+Llama-3.2-1B,FP8,64K
+Llama-3.2-1B,INT4,64K
+Llama-3.2-1B,INT2,< 2K
+Llama-3.2-1B,INT2 (KIVI),< 2K
+Llama-3.2-3B,BF16,128K+
+Llama-3.2-3B,FP8,128K+
+Llama-3.2-3B,INT4,128K+
+Llama-3.2-3B,INT2,< 2K
+Llama-3.2-3B,INT2 (KIVI),128K+

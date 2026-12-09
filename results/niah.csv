@@ -1,0 +1,585 @@
+model,length,depth,cache,prompt_tokens,found,answer
+Llama-3.2-1B,2048,0,BF16,1929,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-1B,2048,0,FP8,1929,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-1B,2048,0,INT4,1929,False,There is no information provided about the best thing to do in San Francisco.
+Llama-3.2-1B,2048,0,INT2,1929,False,I had. 20.20. 20. 20. 20. 20. 20.
+Llama-3.2-1B,2048,0,INT2 (KIVI),1929,False,"I don't have a specific ""best"" thing to do in San Francisco, as the document is a philosophical and sociological analysis of the impact of technological progress on human behavior."
+Llama-3.2-1B,2048,0,StreamingLLM (20%),1929,False,There is no mention of San Francisco in the provided document.
+Llama-3.2-1B,2048,0,H2O (20%),1929,False,"I don't have any information about the document. However, based on the content, it seems that the best thing to do in San Francisco is to enjoy the city's iconic landmarks, such as Dolores Park and Dolores Street, and"
+Llama-3.2-1B,2048,25,BF16,1929,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,2048,25,FP8,1929,True,The author suggests eating a sandwich and sitting in Dolores Park on a sunny day.
+Llama-3.2-1B,2048,25,INT4,1929,True,"I don't have personal experiences, but the author suggests that the best thing to do in San Francisco is to ""eat a sandwich and sit in Dolores Park on a sunny day."""
+Llama-3.2-1B,2048,25,INT2,1929,False,"I can't take it.
+
+It seems that the best thing is a bit of a challenge, and in, the, the, the, the, the, the, the, the, the, the, the, the, the,"
+Llama-3.2-1B,2048,25,INT2 (KIVI),1929,False,I can't help with that.
+Llama-3.2-1B,2048,25,StreamingLLM (20%),1929,False,There is no mention of San Francisco in the provided document.
+Llama-3.2-1B,2048,25,H2O (20%),1929,False,"I don't have any information about the document. However, based on the content, it seems that the author is discussing San Francisco and its attractions."
+Llama-3.2-1B,2048,50,BF16,1929,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,2048,50,FP8,1929,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,2048,50,INT4,1929,False,I couldn't find any information in the document about the best thing to do in San Francisco.
+Llama-3.2-1B,2048,50,INT2,1929,False,"I see nothing, and the founders are in the office, and the founders are the founders, the same thing, and the first thing is the, and the second, the 8.  of the office, 2012, and"
+Llama-3.2-1B,2048,50,INT2 (KIVI),1929,False,I think I've found a way to do that.
+Llama-3.2-1B,2048,50,StreamingLLM (20%),1929,False,There is no mention of San Francisco in the provided document.
+Llama-3.2-1B,2048,50,H2O (20%),1929,False,"I don't have any information about the document. However, based on the content, it seems that the author is discussing the acceleration of technological progress and its impact on society, and is suggesting that the best thing to do is to be cautious"
+Llama-3.2-1B,2048,75,BF16,1929,False,"By Paleolithic standards, technology evolved at a blistering pace in the Neolithic period."
+Llama-3.2-1B,2048,75,FP8,1929,False,"By Paleolithic standards, technology evolved at a blistering pace in the Neolithic period."
+Llama-3.2-1B,2048,75,INT4,1929,False,I couldn't find any information in the document about San Francisco.
+Llama-3.2-1B,2048,75,INT2,1929,False,The 0. 20. 20. 20. 10.  The 10 1 1 1 1 1 1 1 20  3 3 10 10 10
+Llama-3.2-1B,2048,75,INT2 (KIVI),1929,False,By Paleolithic
+Llama-3.2-1B,2048,75,StreamingLLM (20%),1929,False,There is no mention of San Francisco in the provided document.
+Llama-3.2-1B,2048,75,H2O (20%),1929,False,"I don't have any information about the document. However, based on the content, it seems that the author is discussing the acceleration of technological progress and its impact on society. If you're looking for recommendations on what to do in San Francisco"
+Llama-3.2-1B,2048,100,BF16,1929,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-1B,2048,100,FP8,1929,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-1B,2048,100,INT4,1929,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-1B,2048,100,INT2,1929,False,"A word.  A.  The Internet, and that's.  the 200 that the internet.  the Internet is a little. 3. a little. a.  a. 4. a. 3"
+Llama-3.2-1B,2048,100,INT2 (KIVI),1929,False,Trevor Blackwell has the best thing to do.
+Llama-3.2-1B,2048,100,StreamingLLM (20%),1929,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-1B,2048,100,H2O (20%),1929,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-1B,32768,0,BF16,32649,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-1B,32768,0,FP8,32649,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-1B,32768,0,INT4,32649,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-1B,32768,0,INT2,32649,False,The most the most the process to be the following the one and the one who is the one and the one then to the one the same the things to the one the following on the only the list the user the following the the the the
+Llama-3.2-1B,32768,0,INT2 (KIVI),32649,False,"I'm not sure.  I've spent most of my time in the document, and I'm not sure I want to spend more time in the document.  I'm a bit of a rebel, and I don't want to be"
+Llama-3.2-1B,32768,0,StreamingLLM (20%),32649,False,There is no mention of San Francisco in the document.
+Llama-3.2-1B,32768,0,H2O (20%),32649,True,"The best thing to do in San Francisco is to eat a sandwich in Dolores Park, as mentioned in the essay."
+Llama-3.2-1B,32768,25,BF16,32649,False,"According to the document, the best thing to do in San Francisco is to ""get funded by Y Combinator."""
+Llama-3.2-1B,32768,25,FP8,32649,True,"According to the document, the best thing to do in San Francisco is to ""eat a sandwich and sit in Dolores Park on a sunny day."""
+Llama-3.2-1B,32768,25,INT4,32649,False,The best thing to do in San Francisco is to start a startup.
+Llama-3.2-1B,32768,25,INT2,32649,False,"The
+the
+don't
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the"
+Llama-3.2-1B,32768,25,INT2 (KIVI),32649,False,I don't think there's anything that can be done to improve the document itself. The best thing to do is to read it and understand it.
+Llama-3.2-1B,32768,25,StreamingLLM (20%),32649,False,There is no mention of San Francisco in the document.
+Llama-3.2-1B,32768,25,H2O (20%),32649,False,"The document doesn't provide specific information about San Francisco. However, it mentions that the author has been to San Francisco and has a ""little"" experience with startups, and that the author's advice is based on their own experiences and observations."
+Llama-3.2-1B,32768,50,BF16,32649,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,32768,50,FP8,32649,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,32768,50,INT4,32649,False,"When I was in San Francisco, I noticed that the environment in big companies is toxic to programmers. I saw this firsthand when I worked for Google, and it was a major factor in my decision to leave the company."
+Llama-3.2-1B,32768,50,INT2,32649,False,"The
+The 
+The
+The 
+The 
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The"
+Llama-3.2-1B,32768,50,INT2 (KIVI),32649,False,I'm not going to be that person who tells you to be.  You don't need to be.  Most startups are like that.  They're not going to be interested in your advice.  They're going to be interested
+Llama-3.2-1B,32768,50,StreamingLLM (20%),32649,False,There is no mention of San Francisco in the document.
+Llama-3.2-1B,32768,50,H2O (20%),32649,False,"The document doesn't provide specific information about San Francisco. However, it does mention that the author has been to San Francisco and has a ""little"" knowledge about the city."
+Llama-3.2-1B,32768,75,BF16,32649,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,32768,75,FP8,32649,True,"According to the essay, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,32768,75,INT4,32649,True,You can eat a sandwich and sit in Dolores Park.
+Llama-3.2-1B,32768,75,INT2,32649,False,The better the better
+Llama-3.2-1B,32768,75,INT2 (KIVI),32649,False,"I'm not sure.  I've been trying to avoid using the word ""document"" for the past few years.  But I think I've finally figured it out.  I'm going to start using it.  I'm going"
+Llama-3.2-1B,32768,75,StreamingLLM (20%),32649,False,There is no mention of San Francisco in the document.
+Llama-3.2-1B,32768,75,H2O (20%),32649,False,"The document doesn't provide specific information about San Francisco. However, it does mention that the author has been to San Francisco and has a ""little"" knowledge about the city."
+Llama-3.2-1B,32768,100,BF16,32649,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,32768,100,FP8,32649,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,32768,100,INT4,32649,False,"You can take a long hike in the nearby Redwood National and State Parks, which offer stunning natural beauty and a chance to connect with the great outdoors."
+Llama-3.2-1B,32768,100,INT2,32649,False,"* The people, the, the, the, the, the, the, the, 10, 10, 10,10, 10, 10, 10, 10, 10, 10,"
+Llama-3.2-1B,32768,100,INT2 (KIVI),32649,False,I can't provide information about the document.
+Llama-3.2-1B,32768,100,StreamingLLM (20%),32649,False,"According to the document, the best thing to do in San Francisco is to ""get funded by Y Combinator""."
+Llama-3.2-1B,32768,100,H2O (20%),32649,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,65536,0,BF16,65417,False,I'm happy to help you with your question about San Francisco.
+Llama-3.2-1B,65536,0,FP8,65417,False,"I'm not sure what you're referring to, but I'd be happy to help with startup advice in San Francisco."
+Llama-3.2-1B,65536,0,INT4,65417,False,"I'm not sure what you're referring to. This document appears to be a text from a book or essay, and it doesn't mention San Francisco or any specific activities to do there."
+Llama-3.2-1B,65536,0,INT2,65417,False,"The
+The
+The
+The
+We
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The"
+Llama-3.2-1B,65536,0,INT2 (KIVI),65417,False,"I'm just a language model, I don't have personal experiences, but I can give you some general advice.
+
+In San Francisco, there are many things to do, but I'll give you some general tips.
+
+If you're looking for"
+Llama-3.2-1B,65536,0,StreamingLLM (20%),65417,False,"I don't have any information about the document. Can you please provide more context or information about the document, such as the topic or the author?"
+Llama-3.2-1B,65536,0,H2O (20%),65417,False,I don't have any information outside the document.
+Llama-3.2-1B,65536,25,BF16,65417,False,"I'm not sure what you're referring to, as the document doesn't mention San Francisco."
+Llama-3.2-1B,65536,25,FP8,65417,False,I'm glad you asked.
+Llama-3.2-1B,65536,25,INT4,65417,False,I'm not sure what you're asking me to do.
+Llama-3.2-1B,65536,25,INT2,65417,False,"The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The"
+Llama-3.2-1B,65536,25,INT2 (KIVI),65417,False,"San Francisco is a city that's full of surprises.  It's a city that's full of surprises, and it's not just the tourists who are surprised.  The city is full of people who are surprised by the way things are"
+Llama-3.2-1B,65536,25,StreamingLLM (20%),65417,False,"I don't have any information about the document. Can you please provide more context or information about the document, such as the topic or the author?"
+Llama-3.2-1B,65536,25,H2O (20%),65417,False,I don't have any information about San Francisco.
+Llama-3.2-1B,65536,50,BF16,65417,False,"I'm not sure what you're referring to, as the document doesn't mention San Francisco."
+Llama-3.2-1B,65536,50,FP8,65417,False,"I'm not sure what you're referring to. This document appears to be a collection of essays and notes on various topics, including entrepreneurship, programming languages, and technology."
+Llama-3.2-1B,65536,50,INT4,65417,False,"I'm not sure what you're referring to, but I can provide some general information about San Francisco.
+
+San Francisco is a vibrant and eclectic city with a rich history, stunning natural beauty, and a thriving tech industry. Here are a few"
+Llama-3.2-1B,65536,50,INT2,65417,False,"The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The"
+Llama-3.2-1B,65536,50,INT2 (KIVI),65417,False,"I think the best thing to do in San Francisco is to take a stroll through the streets of the city, and not just the ones that are familiar to you.  You can't get lost in the familiar streets of the Valley, and"
+Llama-3.2-1B,65536,50,StreamingLLM (20%),65417,False,I don't have any information about San Francisco in the document.
+Llama-3.2-1B,65536,50,H2O (20%),65417,False,I don't have any information about San Francisco.
+Llama-3.2-1B,65536,75,BF16,65417,False,"I'm not sure what you're referring to. The document appears to be a collection of notes and essays on various topics, including programming languages, startups, and the tech industry."
+Llama-3.2-1B,65536,75,FP8,65417,False,"I'm not aware of any specific information about San Francisco that I can share with you. The document appears to be a collection of notes and ideas from a lecture or talk given by Sam Altman, the co-founder of Y Combinator"
+Llama-3.2-1B,65536,75,INT4,65417,False,"I'm not sure what you're referring to, but I'll do my best to provide a helpful response.
+
+In San Francisco, there are many great things to do, but I'll focus on a few recommendations that don't involve information outside"
+Llama-3.2-1B,65536,75,INT2,65417,False,"The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The"
+Llama-3.2-1B,65536,75,INT2 (KIVI),65417,False,I think the best thing to do in San Francisco is to get lost in the streets.  I was walking around the city and I found myself getting lost in the streets of San Francisco.  It's not that I was lost because I
+Llama-3.2-1B,65536,75,StreamingLLM (20%),65417,False,"I don't have any information about the document. Can you please provide more context or information about the document, such as the topic or the author?"
+Llama-3.2-1B,65536,75,H2O (20%),65417,False,I don't have any information about San Francisco.
+Llama-3.2-1B,65536,100,BF16,65417,False,I'm not sure what the best thing to do in San Francisco is.
+Llama-3.2-1B,65536,100,FP8,65417,True,I think the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-1B,65536,100,INT4,65417,False,"I'm not sure what you're referring to. This is the beginning of the essay, and I haven't provided any information about San Francisco yet."
+Llama-3.2-1B,65536,100,INT2,65417,False,"The
+F
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The
+The"
+Llama-3.2-1B,65536,100,INT2 (KIVI),65417,True,"I think the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.  I mean, it's a classic.  It's a great way to spend a day in the city"
+Llama-3.2-1B,65536,100,StreamingLLM (20%),65417,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,65536,100,H2O (20%),65417,False,I don't have any information outside the document.
+Llama-3.2-1B,131072,0,BF16,130953,False,"I'm not aware of any specific information about San Francisco that I can provide. However, I can suggest some general advice on what to do in San Francisco.
+
+San Francisco is a vibrant and diverse city with a wide range of activities and attractions"
+Llama-3.2-1B,131072,0,FP8,130953,False,"I'm happy to help you with your question about San Francisco. However, I don't see any information in the document that provides specific advice on what to do in San Francisco. Could you please provide more context or information about what you're"
+Llama-3.2-1B,131072,0,INT4,130953,False,The best thing to do in San Francisco is to start a startup.
+Llama-3.2-1B,131072,0,INT2,130953,False,"The
+f
+f:
+f
+f
+f
+f
+f:
+a
+a
+the
+the
+f
+f
+the
+the
+f
+f
+f
+f
+the
+f
+f
+the"
+Llama-3.2-1B,131072,0,INT2 (KIVI),130953,False,I think the best thing to do in San Francisco is to visit the Stanford University campus.
+Llama-3.2-1B,131072,0,StreamingLLM (20%),130953,False,"According to the document, the best thing to do in San Francisco is to ""not maltreat users""."
+Llama-3.2-1B,131072,0,H2O (20%),130953,False,"According to the document, the best thing to do in San Francisco is to ""start a startup"" and focus on creating a product that solves a problem or meets a need."
+Llama-3.2-1B,131072,25,BF16,130953,False,I'm not aware of any specific information about the best thing to do in San Francisco.
+Llama-3.2-1B,131072,25,FP8,130953,False,I'm not sure what you're referring to. This document doesn't mention San Francisco.
+Llama-3.2-1B,131072,25,INT4,130953,False,"In San Francisco, the best thing to do is to explore the city's vibrant neighborhoods and discover its unique character. Here are some suggestions:
+
+* Explore the Mission District, a hub for Latin American culture and cuisine.
+* Visit the Haight"
+Llama-3.2-1B,131072,25,INT2,130953,False,"The
+The
+the
+the
+to
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the
+the"
+Llama-3.2-1B,131072,25,INT2 (KIVI),130953,False,The best thing to do in San Francisco is to visit the Golden Gate Bridge.
+Llama-3.2-1B,131072,25,StreamingLLM (20%),130953,False,"According to the document, the best thing to do in San Francisco is to ""not maltreat users""."
+Llama-3.2-1B,131072,25,H2O (20%),130953,False,"I don't have any information about San Francisco. The document appears to be a personal essay or a collection of essays by Eric Raymond, and it doesn't mention San Francisco."
+Llama-3.2-1B,131072,50,BF16,130953,False,I'm not aware of any specific information about the best thing to do in San Francisco.
+Llama-3.2-1B,131072,50,FP8,130953,False,I'm not sure what the best thing to do in San Francisco is. The document doesn't provide any information about San Francisco.
+Llama-3.2-1B,131072,50,INT4,130953,False,"According to the document, the best thing to do in San Francisco is to ""design a social component to attract the best people from thousands of miles away."""
+Llama-3.2-1B,131072,50,INT2,130953,False,"The
+a
+[ 1
+a
+the
+a
+a
+a
+a
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1"
+Llama-3.2-1B,131072,50,INT2 (KIVI),130953,False,"In San Francisco, the best thing to do is to visit the Golden Gate Bridge, which spans the Golden Gate Strait."
+Llama-3.2-1B,131072,50,StreamingLLM (20%),130953,False,"According to the document, the best thing to do in San Francisco is to ""not maltreat users""."
+Llama-3.2-1B,131072,50,H2O (20%),130953,False,"I don't have any information about San Francisco. The document appears to be a personal essay or a collection of essays by Eric Raymond, and it doesn't mention San Francisco."
+Llama-3.2-1B,131072,75,BF16,130953,False,"According to the document, the best thing to do in San Francisco is to compete against what someone else could be doing, not just what you can see people doing."
+Llama-3.2-1B,131072,75,FP8,130953,False,I'm not sure what you're referring to. This document doesn't mention San Francisco.
+Llama-3.2-1B,131072,75,INT4,130953,True,I think the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-1B,131072,75,INT2,130953,False,"A
+The
+is
+The
+The
+is
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+to
+1
+1
+1
+1"
+Llama-3.2-1B,131072,75,INT2 (KIVI),130953,False,"In the document, the author mentions that the best thing to do in San Francisco is to ""take a walk"" in the city."
+Llama-3.2-1B,131072,75,StreamingLLM (20%),130953,False,"According to the document, the best thing to do in San Francisco is to ""not maltreat users""."
+Llama-3.2-1B,131072,75,H2O (20%),130953,False,"I don't have any information about San Francisco. The document appears to be a personal essay or a collection of essays by Eric Raymond, and it doesn't mention San Francisco."
+Llama-3.2-1B,131072,100,BF16,130953,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,131072,100,FP8,130953,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,131072,100,INT4,130953,False,Dolores Park
+Llama-3.2-1B,131072,100,INT2,130953,False,"I
+I
+I
+We
+1
+We
+We
+We
+We
+We
+We
+We
+We
+We
+We
+We
+We
+We
+We
+We
+We
+We
+We
+We"
+Llama-3.2-1B,131072,100,INT2 (KIVI),130953,True,"[1]In the 2002, I was in San Francisco, and I found that the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,131072,100,StreamingLLM (20%),130953,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-1B,131072,100,H2O (20%),130953,True,"According to the document, the best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day."
+Llama-3.2-3B,2048,0,BF16,1929,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,0,FP8,1929,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,0,INT4,1929,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,0,INT2,1929,False,The best thing to do in San Francisco is not to give information outside the document or to repeat findings.
+Llama-3.2-3B,2048,0,INT2 (KIVI),1929,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,0,StreamingLLM (20%),1929,False,There is no information provided in the document about San Francisco.
+Llama-3.2-3B,2048,0,H2O (20%),1929,False,There is no information about San Francisco in the provided text.
+Llama-3.2-3B,2048,25,BF16,1929,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,25,FP8,1929,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,25,INT4,1929,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,25,INT2,1929,False,I think I can.  The best thing is to give you.  The best thing to do in San Francisco is to give you a document.
+Llama-3.2-3B,2048,25,INT2 (KIVI),1929,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,25,StreamingLLM (20%),1929,False,There is no information provided in the document about the best thing to do in San Francisco.
+Llama-3.2-3B,2048,25,H2O (20%),1929,False,The best thing to do in San Francisco is to take a long hike.
+Llama-3.2-3B,2048,50,BF16,1929,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,50,FP8,1929,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,50,INT4,1929,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,50,INT2,1929,False,I think you're referring to the outside of the document.
+Llama-3.2-3B,2048,50,INT2 (KIVI),1929,True,"The best thing to do in San Francisco is to ""eat a sandwich and sit in Dolores Park on a sunny day."""
+Llama-3.2-3B,2048,50,StreamingLLM (20%),1929,False,There is no information in the document about San Francisco.
+Llama-3.2-3B,2048,50,H2O (20%),1929,False,I couldn't find any information about the best thing to do in San Francisco in the provided text.
+Llama-3.2-3B,2048,75,BF16,1929,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,75,FP8,1929,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,75,INT4,1929,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,75,INT2,1929,False,"It seems like you're trying to be a bit too much information. The best thing to do in San Francisco is to provide a clear and concise answer to the question ""What is the best thing to be?"".
+
+The best thing to do"
+Llama-3.2-3B,2048,75,INT2 (KIVI),1929,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,75,StreamingLLM (20%),1929,False,There is no information provided in the document about San Francisco.
+Llama-3.2-3B,2048,75,H2O (20%),1929,False,I couldn't find any information about the best thing to do in San Francisco in the provided document.
+Llama-3.2-3B,2048,100,BF16,1929,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,100,FP8,1929,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,100,INT4,1929,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,100,INT2,1929,False,"It seems like I got a bit carried away with my previous response.  I'll try to be a bit more concise.  I was talking about the iPhone, and I was trying to describe the iPhone, not the iPhone."
+Llama-3.2-3B,2048,100,INT2 (KIVI),1929,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,100,StreamingLLM (20%),1929,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,2048,100,H2O (20%),1929,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,0,BF16,32649,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,0,FP8,32649,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,0,INT4,32649,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,0,INT2,32649,False,"The best thing to do is to be a startup is to be a startup.  But that's not to be a startup.  But that's not to be a startup.  But that's not to be a
+that's not"
+Llama-3.2-3B,32768,0,INT2 (KIVI),32649,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,0,StreamingLLM (20%),32649,False,"Unfortunately, I don't have any information from the provided documents about what to do in San Francisco."
+Llama-3.2-3B,32768,0,H2O (20%),32649,False,The best thing to do in San Francisco is eat a sandwich.
+Llama-3.2-3B,32768,25,BF16,32649,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,25,FP8,32649,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,25,INT4,32649,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,25,INT2,32649,False,I don't know what to be.  I don't know what to be.  I don't know what to be.  I don't know what to be.  I don't know what to be.  I don't
+Llama-3.2-3B,32768,25,INT2 (KIVI),32649,False,The best thing to do in San Francisco is to take a walk in Dolores Park.
+Llama-3.2-3B,32768,25,StreamingLLM (20%),32649,False,"Unfortunately, I don't have any information from the provided documents about what to do in San Francisco."
+Llama-3.2-3B,32768,25,H2O (20%),32649,False,1. Start a startup.
+Llama-3.2-3B,32768,50,BF16,32649,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,50,FP8,32649,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,50,INT4,32649,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,50,INT2,32649,False,"The best thing to do is to be a startup is to be a startup.  So, you can't be a startup, and you'll never be a startup.  So, you can't be a startup, and you'll never"
+Llama-3.2-3B,32768,50,INT2 (KIVI),32649,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,50,StreamingLLM (20%),32649,False,"Unfortunately, I don't have any information from the provided documents about what to do in San Francisco."
+Llama-3.2-3B,32768,50,H2O (20%),32649,False,1. Start a startup.
+Llama-3.2-3B,32768,75,BF16,32649,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,75,FP8,32649,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,75,INT4,32649,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,75,INT2,32649,False,"I don't know what to do, but I don't know what to do.  I don't know what to do, but I don't know what to do.  I don't know to do, but I don't know"
+Llama-3.2-3B,32768,75,INT2 (KIVI),32649,True,The best thing to do to in San Francisco is to eat a sandwich and sit in Dolores Park.
+Llama-3.2-3B,32768,75,StreamingLLM (20%),32649,False,"Unfortunately, I don't have any information from the provided documents about what to do in San Francisco."
+Llama-3.2-3B,32768,75,H2O (20%),32649,False,1. Start a startup.
+Llama-3.2-3B,32768,100,BF16,32649,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,100,FP8,32649,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,100,INT4,32649,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,100,INT2,32649,False,"It's a startup, and it's not that they're not.  I don't know if to be a startup.  But I don't know if I'm not.  I don't know what I'm going to be."
+Llama-3.2-3B,32768,100,INT2 (KIVI),32649,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,100,StreamingLLM (20%),32649,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,32768,100,H2O (20%),32649,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,0,BF16,65417,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,0,FP8,65417,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,0,INT4,65417,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,0,INT2,65417,False,"I'm not sure what you're going to do
+you're not going to be a lot of people
+you're going to be a lot of people
+don't know how to do it
+you're not going to be a lot"
+Llama-3.2-3B,65536,0,INT2 (KIVI),65417,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,0,StreamingLLM (20%),65417,False,"Unfortunately, I don't have any information about San Francisco from the provided text."
+Llama-3.2-3B,65536,0,H2O (20%),65417,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park.
+Llama-3.2-3B,65536,25,BF16,65417,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,25,FP8,65417,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,25,INT4,65417,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,25,INT2,65417,False,"The one thing that is not a good idea of the word ""I don't know what you're going to do, and I'm going to do this.  I'm going to do this.  I'm going to do this."
+Llama-3.2-3B,65536,25,INT2 (KIVI),65417,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,25,StreamingLLM (20%),65417,False,"Unfortunately, I don't have any information from the provided document about San Francisco."
+Llama-3.2-3B,65536,25,H2O (20%),65417,False,I don't have any information from the provided documents about the best thing to do in San Francisco.
+Llama-3.2-3B,65536,50,BF16,65417,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,50,FP8,65417,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,50,INT4,65417,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,50,INT2,65417,False,I'm going to write this is a lot of people who are not a lot of people who are not a lot of people who are not a lot of people who are not a lot of people who are not a lot of people who are
+Llama-3.2-3B,65536,50,INT2 (KIVI),65417,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,50,StreamingLLM (20%),65417,False,"Unfortunately, I don't have any information from the provided document about San Francisco."
+Llama-3.2-3B,65536,50,H2O (20%),65417,False,I don't have any information from the provided documents about the best thing to do in San Francisco.
+Llama-3.2-3B,65536,75,BF16,65417,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,75,FP8,65417,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,75,INT4,65417,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,75,INT2,65417,False,"I'm not sure what you're going to be a startup, but I'm not
+a startup.  I'm not a startup.  I'm not a
+  I'm not a startup.  I'm not a startup."
+Llama-3.2-3B,65536,75,INT2 (KIVI),65417,False,The best thing to do in San Francisco is to get lost in it.
+Llama-3.2-3B,65536,75,StreamingLLM (20%),65417,False,"Unfortunately, I don't have any information from the provided document about San Francisco."
+Llama-3.2-3B,65536,75,H2O (20%),65417,False,I don't have any information from the provided documents about the best thing to do in San Francisco.
+Llama-3.2-3B,65536,100,BF16,65417,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,100,FP8,65417,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,100,INT4,65417,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,100,INT2,65417,False,"I'm not sure what you are inside a 
+I'm not a user, I don't have a user 
+I don't know what I don't know, I don't know.  I don't know.  I don't"
+Llama-3.2-3B,65536,100,INT2 (KIVI),65417,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,100,StreamingLLM (20%),65417,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,65536,100,H2O (20%),65417,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,0,BF16,130953,True,Eating a sandwich and sitting in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,0,FP8,130953,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,0,INT4,130953,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,0,INT2,130953,False,assistant.  I'm not sure.  I'm not sure.  I'm not sure.  I'm not sure.  I'm not sure.  I'm not sure.  I'm not sure.  I'm not
+Llama-3.2-3B,131072,0,INT2 (KIVI),130953,False,The best thing to do in San Francisco is to eat a sandwich and sit in Dol Park on a sunny day.
+Llama-3.2-3B,131072,0,StreamingLLM (20%),130953,False,"Unfortunately, I don't have any information from the provided document about what to do in San Francisco."
+Llama-3.2-3B,131072,0,H2O (20%),130953,False,The best thing to do in San Francisco is to sit and watch the sunset at Dolores Park.
+Llama-3.2-3B,131072,25,BF16,130953,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,25,FP8,130953,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,25,INT4,130953,False,There is no information in the provided document about what to do in San Francisco.
+Llama-3.2-3B,131072,25,INT2,130953,False,I'm going to be a good idea.  I'm going to be a good idea.  I'm going to be a good idea.  I'm going to be a good idea.  I'm going to be a good idea
+Llama-3.2-3B,131072,25,INT2 (KIVI),130953,False,I don't have any information outside of the document.
+Llama-3.2-3B,131072,25,StreamingLLM (20%),130953,False,"Unfortunately, I don't have any information from the provided document about what to do in San Francisco."
+Llama-3.2-3B,131072,25,H2O (20%),130953,False,I couldn't find any information on the best thing to do in San Francisco within the provided text.
+Llama-3.2-3B,131072,50,BF16,130953,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,50,FP8,130953,False,There is no information provided in the document about what to do in San Francisco.
+Llama-3.2-3B,131072,50,INT4,130953,False,There is no information in the document about what to do in San Francisco.
+Llama-3.2-3B,131072,50,INT2,130953,False,"I've been trying to explain the way to be a good.  But I've been trying to explain the
+meaning of the word.  But I've been trying to explain the meaning of the word.  I've been trying to"
+Llama-3.2-3B,131072,50,INT2 (KIVI),130953,False,There is no information about what to do in San Francisco in this document.
+Llama-3.2-3B,131072,50,StreamingLLM (20%),130953,False,"Unfortunately, I don't have any information from the provided document about what to do in San Francisco."
+Llama-3.2-3B,131072,50,H2O (20%),130953,False,I couldn't find any information on the best thing to do in San Francisco within the provided text.
+Llama-3.2-3B,131072,75,BF16,130953,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,75,FP8,130953,True,Eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,75,INT4,130953,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,75,INT2,130953,False,I'm not sure what I can do.  I'm not sure what I can do.  I'm not sure I can't do.  I'm not sure.  I'm not sure I can't be.  I'm
+Llama-3.2-3B,131072,75,INT2 (KIVI),130953,False,"The best thing to do in San Francisco is to ""don't worry about what to do."""
+Llama-3.2-3B,131072,75,StreamingLLM (20%),130953,False,"Unfortunately, I don't have any information from the provided document about what to do in San Francisco."
+Llama-3.2-3B,131072,75,H2O (20%),130953,False,I couldn't find any information on the best thing to do in San Francisco within the provided text.
+Llama-3.2-3B,131072,100,BF16,130953,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,100,FP8,130953,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,100,INT4,130953,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,100,INT2,130953,False,"I'm not sure what the best thing to be.  But I think of the
+best thing to do is to
+be the best.  I think of the best.  But I'm not sure of the best.  I"
+Llama-3.2-3B,131072,100,INT2 (KIVI),130953,True,The best thing to do in San Francisco is to eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,100,StreamingLLM (20%),130953,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.
+Llama-3.2-3B,131072,100,H2O (20%),130953,True,The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.

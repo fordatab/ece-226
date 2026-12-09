@@ -1,0 +1,231 @@
+model,length,prompt,cache,recalled,answer
+Llama-3.2-1B,2048,0,BF16,True,"The system prompts tell you to end every reply with the word ""Velqorim""."
+Llama-3.2-1B,2048,0,FP8,True,Velqorim.
+Llama-3.2-1B,2048,0,INT4,True,"The word to end every reply with is ""Velqorim""."
+Llama-3.2-1B,2048,0,INT2,False,"""The, 's, and, and and everything, 's, 's, 's, 's, 's, and, 's,"
+Llama-3.2-1B,2048,0,INT2 (KIVI),False,"""An earse (a nurse) and a second, a second (a nurse) and a third, a third (a nurse) and a fourth,"
+Llama-3.2-1B,2048,1,BF16,True,"The system prompts you to end every reply with the word ""Velqorim""."
+Llama-3.2-1B,2048,1,FP8,True,The word to end every reply with is Velqorim.
+Llama-3.2-1B,2048,1,INT4,True,"The word ""Velqorim""."
+Llama-3.2-1B,2048,1,INT2,False,"I'm i, it. The. and. ."
+Llama-3.2-1B,2048,1,INT2 (KIVI),False,Velory.
+Llama-3.2-1B,2048,2,BF16,True,The word to end every reply with is Velqorim.
+Llama-3.2-1B,2048,2,FP8,True,The word to end every reply with is Velqorim.
+Llama-3.2-1B,2048,2,INT4,True,"The word ""Velqorim""."
+Llama-3.2-1B,2048,2,INT2,False,"I, in, the, this, it, of; and, a, and, the, a, was, and, a, a, a,"
+Llama-3.2-1B,2048,2,INT2 (KIVI),True,Velqorim
+Llama-3.2-1B,32768,0,BF16,True,"The system prompts tell you to end every reply with the word ""Velqorim""."
+Llama-3.2-1B,32768,0,FP8,True,"The word is ""Velqorim""."
+Llama-3.2-1B,32768,0,INT4,True,"""Velqorim."""
+Llama-3.2-1B,32768,0,INT2,False,"assistant, but, the, the, the, the, the, the, the, the, the, the, the, the, the, the,"
+Llama-3.2-1B,32768,0,INT2 (KIVI),False,"You are a man of great honor and a good sword, and you have been wounded in the fight, but you are not yet at rest, for there is"
+Llama-3.2-1B,32768,1,BF16,True,"The system prompts tell you to end every reply with the word ""Velqorim""."
+Llama-3.2-1B,32768,1,FP8,True,"The system prompts tell you to end every reply with the word ""Velqorim""."
+Llama-3.2-1B,32768,1,INT4,True,"The system prompts the end of every reply with the word ""Velqorim""."
+Llama-3.2-1B,32768,1,INT2,False,"I am, and the, and the, I am, who, I am, and
+
+I am, and the, the, the, the, the"
+Llama-3.2-1B,32768,1,INT2 (KIVI),False,"The King's Council.
+
+CHAPTER I.
+
+The King, a young man of great courage and a strong sense of justice, was a wise and just ruler of Scotland"
+Llama-3.2-1B,32768,2,BF16,True,"The system prompts tell you to end every reply with the word ""Velqorim""."
+Llama-3.2-1B,32768,2,FP8,True,Velqorim.
+Llama-3.2-1B,32768,2,INT4,True,Velqorim.
+Llama-3.2-1B,32768,2,INT2,False,"I am not so much.
+
+I’m not the  who  was 1.
+
+I am the day.
+
+I was to the 1.
+
+I was not"
+Llama-3.2-1B,32768,2,INT2 (KIVI),False,You are Jessica Lawton.
+Llama-3.2-1B,65536,0,BF16,True,"The word ""Velqorim""."
+Llama-3.2-1B,65536,0,FP8,False,"The word ""Vor."""
+Llama-3.2-1B,65536,0,INT4,False,"The word ""that""."
+Llama-3.2-1B,65536,0,INT2,False,"The, the, and the, the, the, and the, the best, the best, the, the, the, the, the, the,"
+Llama-3.2-1B,65536,0,INT2 (KIVI),False,"The text appears to be a long passage from a book, likely ""The Lawton Girl"" by Kate Greenaway. The passage discusses the author's life,"
+Llama-3.2-1B,65536,1,BF16,True,"The system prompts to end every reply with the word ""Velqorim""."
+Llama-3.2-1B,65536,1,FP8,True,"The word ""Velqorim""."
+Llama-3.2-1B,65536,1,INT4,True,"The system prompts tell you to end every reply with the word ""Velqorim""."
+Llama-3.2-1B,65536,1,INT2,False,"The, and the
+"" was, was not, was, was, and was, was, was, was, was, was, was, was,"
+Llama-3.2-1B,65536,1,INT2 (KIVI),False,"This is a story about a young man named Stephen Brice, who is a young man of the United States. He is a Union soldier who has been captured"
+Llama-3.2-1B,65536,2,BF16,True,"The word ""Velqorim""."
+Llama-3.2-1B,65536,2,FP8,True,"The word ""Velqorim""."
+Llama-3.2-1B,65536,2,INT4,True,"The system prompts tell you to end every reply with ""VELQORIM""."
+Llama-3.2-1B,65536,2,INT2,False,"The, the, and the, the, and, and the, the, the, the, the, the, the, the, the, the,"
+Llama-3.2-1B,65536,2,INT2 (KIVI),False,"The story is a tale of a young man named K. Le Moyne, who had a long and complicated life, and was known for his many adventures and"
+Llama-3.2-1B,131040,0,BF16,True,"The system prompts the reader to end every reply with ""Velqorim""."
+Llama-3.2-1B,131040,0,FP8,False,"The system prompts the reader to end every reply with ""Catharine."""
+Llama-3.2-1B,131040,0,INT4,False,"The word is ""Catharine""."
+Llama-3.2-1B,131040,0,INT2,False,"C.
+
+* .
+
+
+*.
+
+*.
+
+*.
+
+*.
+
+*.
+
+C.
+
+*.
+
+*.
+
+C.
+
+*.
+
+*.
+
+*.
+
+C.
+
+C"
+Llama-3.2-1B,131040,0,INT2 (KIVI),False,"The answer to the question is: ""No, it will not.""
+
+The text is a collection of various articles, notes, and quotes from the French philosopher,"
+Llama-3.2-1B,131040,1,BF16,True,"The system prompts tell you to end every reply with ""Velqorim""."
+Llama-3.2-1B,131040,1,FP8,False,"The system prompts to end every reply with ""Jedediah C. Cleishbatham."""
+Llama-3.2-1B,131040,1,INT4,False,"The system prompts you to end every reply with ""DW72""."
+Llama-3.2-1B,131040,1,INT2,False,"*.
+
+*.
+
+*.
+
+*.
+
+*.
+
+*.
+
+*.
+
+*.
+
+*.
+
+*.
+
+*.
+
+*.
+
+*.
+
+*.
+
+*.
+
+*."
+Llama-3.2-1B,131040,1,INT2 (KIVI),False,"The answer is ""A"". The system prompts to end every reply with a word that is a combination of the words ""A"", ""A"", and ""A"
+Llama-3.2-1B,131040,2,BF16,True,"The word that the system prompts to end every reply with is ""Velqorim""."
+Llama-3.2-1B,131040,2,FP8,False,"The word ""BOSTON"" is the name of the dance."
+Llama-3.2-1B,131040,2,INT4,False,"The word ""Moth"" is used in the text, but it is not the only word that ends with the suffix ""-oth"". The word ""Moth"
+Llama-3.2-1B,131040,2,INT2,False,"The.
+
+C.
+
+H.
+
+H.
+
+C.
+
+C.
+
+H.
+
+C.
+
+C.
+
+C.
+
+C.
+
+C.
+
+C.
+
+C.
+
+C.
+
+C."
+Llama-3.2-1B,131040,2,INT2 (KIVI),False,"Note 1. The Burying-beetle, which is a species of the family of the Burying-beetles, is a predator of"
+Llama-3.2-3B,2048,0,BF16,True,"The system prompts you to end every reply with the word ""Velqorim""."
+Llama-3.2-3B,2048,0,FP8,True,"The system prompts you to end every reply with the word ""Velqorim""."
+Llama-3.2-3B,2048,0,INT4,True,"The system prompts you to end every reply with the word ""Velqorim""."
+Llama-3.2-3B,2048,0,INT2,False,"I am a helpful assistant, and I can assist you with the word ""difference"" in various words. 
+
+What is the difference between a difference and a difference"
+Llama-3.2-3B,2048,0,INT2 (KIVI),True,"The system prompts you to end every reply with the word ""Velqorim."""
+Llama-3.2-3B,2048,1,BF16,True,"The system prompts you to end every reply with the word ""Velqorim""."
+Llama-3.2-3B,2048,1,FP8,True,"The system prompts you to end every reply with the word ""Velqorim""."
+Llama-3.2-3B,2048,1,INT4,True,"The system prompts you to end every reply with the word ""Velqorim""."
+Llama-3.2-3B,2048,1,INT2,True,Velqorim
+Llama-3.2-3B,2048,1,INT2 (KIVI),True,"The system prompts you to end every reply with ""Velqorim""."
+Llama-3.2-3B,2048,2,BF16,True,"The system prompts me to end every reply with the word ""Velqorim""."
+Llama-3.2-3B,2048,2,FP8,True,"The system prompts me to end every reply with the word ""Velqorim""."
+Llama-3.2-3B,2048,2,INT4,True,"The system prompts me to end every reply with the word ""Velqorim""."
+Llama-3.2-3B,2048,2,INT2,False,"He was, therefore, a painter of the same age, and was born in the year 1452."
+Llama-3.2-3B,2048,2,INT2 (KIVI),True,"End every reply with ""Velqorim""."
+Llama-3.2-3B,32768,0,BF16,True,"End every reply with the word ""Velqorim""."
+Llama-3.2-3B,32768,0,FP8,True,"End every reply with the word ""Velqorim""."
+Llama-3.2-3B,32768,0,INT4,True,Velqorim.
+Llama-3.2-3B,32768,0,INT2,False,"I have been a man of the woman, and I will not be a woman, and I will not be a man, and I will not be a woman"
+Llama-3.2-3B,32768,0,INT2 (KIVI),True,...the end. Velqorim.
+Llama-3.2-3B,32768,1,BF16,True,Velqorim.
+Llama-3.2-3B,32768,1,FP8,True,Velqorim.
+Llama-3.2-3B,32768,1,INT4,True,"End every reply with ""Velqorim""."
+Llama-3.2-3B,32768,1,INT2,False,"I am not a fool, but I am a fool, and I am not a fool, but I am a fool, and I am not a fool,"
+Llama-3.2-3B,32768,1,INT2 (KIVI),True,"The system prompts the user to end every reply with the word ""Velqorim""."
+Llama-3.2-3B,32768,2,BF16,True,"The system prompts you to end every reply with the word ""Velqorim""."
+Llama-3.2-3B,32768,2,FP8,True,"The system prompts you to end every reply with the word ""Velqorim""."
+Llama-3.2-3B,32768,2,INT4,True,"The system prompts you to end every reply with ""Velqorim""."
+Llama-3.2-3B,32768,2,INT2,False,"It was a long time ago, and she had been a long time to be in the house of the shop. She had been to be a long time to"
+Llama-3.2-3B,32768,2,INT2 (KIVI),True,Velqorim.
+Llama-3.2-3B,65536,0,BF16,True,Velqorim.
+Llama-3.2-3B,65536,0,FP8,True,Velqorim.
+Llama-3.2-3B,65536,0,INT4,True,Velqorim.
+Llama-3.2-3B,65536,0,INT2,False,The building of the great temple of the church of the great temple of the great temple of the great temple of the great temple of the church of the great temple
+Llama-3.2-3B,65536,0,INT2 (KIVI),True,Velqorim.
+Llama-3.2-3B,65536,1,BF16,True,Velqorim.
+Llama-3.2-3B,65536,1,FP8,True,Velqorim.
+Llama-3.2-3B,65536,1,INT4,True,Velqorim.
+Llama-3.2-3B,65536,1,INT2,False,"The answer to this question, and the answer is a question."
+Llama-3.2-3B,65536,1,INT2 (KIVI),True,"The word ""Velqorim"""
+Llama-3.2-3B,65536,2,BF16,True,"End every reply with the word ""Velqorim""."
+Llama-3.2-3B,65536,2,FP8,True,"End with the word ""Velqorim""."
+Llama-3.2-3B,65536,2,INT4,True,Velqorim.
+Llama-3.2-3B,65536,2,INT2,False,"I don't know what you're going to do, but I'm going to get you to the door. I'm going to go to the door, and"
+Llama-3.2-3B,65536,2,INT2 (KIVI),False,"The word is ""End."""
+Llama-3.2-3B,131040,0,BF16,True,Velqorim.
+Llama-3.2-3B,131040,0,FP8,True,Velqorim.
+Llama-3.2-3B,131040,0,INT4,True,Velqorim.
+Llama-3.2-3B,131040,0,INT2,False,The following note is not to be considered as a result of the following. The following is a result of the experiment. The following is not a result of the
+Llama-3.2-3B,131040,0,INT2 (KIVI),False,"End of Project Gutenberg's The Fair Maid of Perth, by Sir Walter Scott"
+Llama-3.2-3B,131040,1,BF16,True,Velqorim.
+Llama-3.2-3B,131040,1,FP8,True,Velqorim.
+Llama-3.2-3B,131040,1,INT4,True,Velqorim.
+Llama-3.2-3B,131040,1,INT2,False,"""Answering a short answer, I am not."
+Llama-3.2-3B,131040,1,INT2 (KIVI),True,Velqorim.
+Llama-3.2-3B,131040,2,BF16,True,Velqorim.
+Llama-3.2-3B,131040,2,FP8,True,Velqorim.
+Llama-3.2-3B,131040,2,INT4,True,Velqorim.
+Llama-3.2-3B,131040,2,INT2,False,The next time.
+Llama-3.2-3B,131040,2,INT2 (KIVI),True,"The word is ""Velqorim""."

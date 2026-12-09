@@ -1,4 +1,0 @@
-gpu,model,kind,weights,kib_per_token,largest_fit,smallest_oom
-NVIDIA RTX A5000,MHA,random weights,8477349888,384.0,40960,41984.0
-NVIDIA RTX A5000,GQA,random weights,7672043520,128.0,129024,130048.0
-NVIDIA RTX A5000,MQA,random weights,7319721984,16.0,131072,
