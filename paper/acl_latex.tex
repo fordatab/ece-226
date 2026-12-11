@@ -263,32 +263,32 @@ To measure how long a prompt can grow before a model fails to recall an instruct
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{figures/stress_memory.png}
-\caption{GPU memory occupied by model weights and KV cache on an RTX A5000 (batch size~1). Lines show analytical predictions; dots show measurements. The open circle marks the longest feasible MHA prompt.}
+\caption{GPU memory occupied by model weights and KV cache on an RTX~A5000 (batch size~1; 1K $= 1{,}024$ tokens). Lines show analytical predictions from Eq.~\ref{eq:kv}; dots show measurements. The open circle marks the longest feasible MHA prompt (48K tokens).}
 \label{fig:memory}
 \end{figure}
 
 \subsection{Memory and Latency Scaling}
-Measured KV cache memory matches the analytical size $2 \cdot L \cdot n_{kv} \cdot d_h \cdot B \cdot S \cdot p$ across all context lengths (Figure~\ref{fig:memory}). The cache overtakes model weights at 20.7K tokens for MHA, 56K for GQA, and 427K for MQA. On the 24\,GB GPU, MHA runs out of memory at 49K tokens, slightly earlier than weights and KV cache alone would allow, because activations during prefill also occupy memory. Both GQA and MQA fit the full 128K context. At 128K, GQA uses 14.0\,GiB for the KV cache, whereas MHA would require 42.0\,GiB.
+Throughout this section we report context lengths in binary thousands (1K $= 1{,}024$ tokens). With $L=28$, $d_h=128$, $B=1$, and $p=2$\,bytes (BF16), Eq.~\ref{eq:kv} gives KV-cache growth rates of 336, 112, and 14\,KiB/token for MHA ($n_{kv}=24$), GQA ($n_{kv}=8$), and MQA ($n_{kv}=1$), respectively; measured allocations match these predictions across all tested lengths (Figure~\ref{fig:memory}). The cache overtakes model weights (6.64, 5.98, and 5.70\,GiB) at 20{,}723 tokens ($\approx$20.2K) for MHA, 56{,}026 ($\approx$54.7K) for GQA, and 426{,}703 ($\approx$416.7K) for MQA. On the 24\,GiB RTX~A5000 (23.5\,GiB CUDA-visible memory), MHA fits up to 48K tokens (49{,}152 tokens; 15.8\,GiB KV cache) and runs out of memory at 49K (50{,}176 tokens)---below the 52{,}768-token ($\approx$51.5K) weights-plus-cache ceiling because prefill activations and runtime buffers also consume VRAM. Both GQA and MQA fit the full 128K (131{,}072-token) context: at 128K, GQA allocates 14.0\,GiB for the cache ($2.3\times$ its weights, peaking at 21.9\,GiB during prefill) and MQA allocates 1.8\,GiB ($0.3\times$ its weights), whereas MHA would require 42.0\,GiB.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{figures/stress_decode.png}
-\caption{Inter-token latency against prompt length. Solid lines are measured; dashed lines denote the memory-bandwidth lower bound.}
+\caption{Median inter-token latency (ITL) against prompt length on an RTX~A5000. Solid lines show measured latency; dashed lines show the memory-bandwidth lower bound $(M_{\mathrm{weights}} + M_{\mathrm{KV}})/\mathrm{BW}$ at the measured 683\,GB/s copy bandwidth.}
 \label{fig:decode}
 \end{figure}
 
-At short contexts ($\le$2K), inter-token latency (ITL) stays flat around 20\,ms for all three variants, roughly twice the memory-bandwidth lower bound, as fixed framework overhead dominates (Figure~\ref{fig:decode}). Above 8K tokens, ITL grows linearly at 1.54\,ms per 1K tokens for MHA and 0.50\,ms for GQA, matching their 3:1 KV-head ratio. Both slopes are nearly $3\times$ steeper than the bandwidth lower bound predicts, because appending a token by concatenating cache tensors copies the entire existing cache (one read and one write) on every decode step before attention reads it again. At 128K, GQA reaches 80\,ms per token ($4\times$ its latency at 2K). MQA scales at only 0.02\,ms per 1K tokens, staying near the 20\,ms floor through 64K and reaching 22.5\,ms at 128K.
-
+Figure~\ref{fig:decode} compares median inter-token latency (ITL) against the memory-bandwidth lower bound computed from the RTX~A5000's measured device copy bandwidth (683\,GB/s). At short contexts ($\le$2K), ITL stays near a 20\,ms floor (19.8--23.2\,ms across variants), roughly twice the 9.0--11.5\,ms bandwidth lower bound, because fixed framework and kernel-launch overhead dominates. From 8K tokens onward (linearly fitted over 8K--32K for MHA and 8K--128K for GQA and MQA), ITL grows at 1.54\,ms per 1K tokens for MHA and 0.50\,ms for GQA, closely matching their 3:1 KV-head ratio. Both slopes are nearly $3\times$ steeper than the bandwidth lower bound predicts (0.52 and 0.17\,ms/1K; ratios $2.98\times$ and $2.93\times$), because dynamic cache updates append each token via tensor concatenation, reading and rewriting the entire existing cache before attention reads it again ($3\times$ cache traffic per step). At 128K, GQA reaches 80.0\,ms/token ($\approx 4.0\times$ its 20\,ms short-context floor). By contrast, MQA scales at only 0.02\,ms per 1K tokens (matching its 0.021\,ms/1K bandwidth slope), staying near 20\,ms through 64K and reaching 22.5\,ms at 128K.
 
 \subsection{Compressed Cache Memory}
-Table~\ref{tab:results} reports packed KV cache sizes at 128K tokens on the 3B GQA model. Compression reduces the 14.0\,GiB baseline by $2\times$ to $5.8\times$, with 2-bit quantization and 20\% token eviction achieving comparable footprints. For integer quantization, actual savings fall slightly below the nominal bit-width ratio because stored scales and zero points add metadata overhead. Paired with GQA, 2-bit quantization brings the cache down to 2.4\,GiB, roughly $17\times$ smaller than uncompressed MHA.
+Table~\ref{tab:results} reports KV-cache memory footprints at 128K tokens on the 3B GQA model alongside long-context quality. Across packed formats, compression shrinks the 14.0\,GiB BF16 baseline by $2.0\times$ to $5.8\times$: FP8 halves it to 7.0\,GiB ($2.0\times$), INT4 reaches 4.2\,GiB ($3.4\times$), naive INT2 reaches 2.4\,GiB ($5.8\times$), and KIVI reaches 2.6\,GiB ($5.3\times$), matching the 2.8\,GiB ($5.0\times$) footprint of 20\% token eviction. For group-wise integer quantization ($G=32$), metadata overhead reduces realized savings well below the nominal bit-width ratio---especially at 2~bits, where FP16 scales and 8-bit zero points (+0.75~bits/element) reduce INT2 from $8\times$ to $5.8\times$, and KIVI's FP16 scales and minima (+1.0~bit/element) plus its 128-token BF16 residual buffer yield $5.3\times$ at 128K. Combined with GQA's $3\times$ reduction over MHA (42.0\,GiB), 2-bit quantization lowers the cache to 2.4\,GiB ($17.5\times$ smaller than uncompressed MHA) for naive INT2 and 2.6\,GiB ($16.0\times$ smaller) for KIVI.
 
 \begin{table}[t]
 \centering
 \small
+\setlength{\tabcolsep}{3.5pt}
 \begin{tabular}{@{}lrrrrr@{}}
 \toprule
- & Memory & \multicolumn{2}{c}{NIAH found} & \multicolumn{2}{c}{Window} \\
+ & Memory & \multicolumn{2}{c}{NIAH (/20)} & \multicolumn{2}{c}{Window} \\
 \cmidrule(lr){3-4}\cmidrule(l){5-6}
 Cache & (GiB) & 1B & 3B & 1B & 3B \\
 \midrule
@@ -298,10 +298,10 @@ INT4         & 4.2  & 5  & 18 & 64K       & $\ge$128K \\
 INT2         & 2.4  & 0  & 0  & $<$2K     & $<$2K \\
 INT2 (KIVI)  & 2.6  & 2  & 14 & $<$2K     & $\ge$128K \\
 StreamingLLM & 2.8  & 3  & 4  & --        & -- \\
-H2O          & 2.8  & 4  & 5  & --        & -- \\
+H2O\textsuperscript{\dag} & 2.8 & 4 & 5 & -- & -- \\
 \bottomrule
 \end{tabular}
-\caption{Memory footprint (128K prompt on Llama-3.2-3B in packed format) and long-context quality (NIAH out of 20 prompts; effective context window, where $\ge$128K denotes retention at the maximum tested length) across caches.}
+\caption{128K-token KV-cache memory on Llama-3.2-3B (packed format) and long-context quality across caches (NIAH prompts retrieved out of 20; effective context window, where $\ge$128K denotes retention at the maximum tested length). \textsuperscript{\dag}H2O shares the 20\% BF16 KV-entry budget measured for StreamingLLM, excluding $\approx$0.02\,GiB of float32 attention-score metadata.}
 \label{tab:results}
 \end{table}
 
@@ -309,24 +309,24 @@ H2O          & 2.8  & 4  & 5  & --        & -- \\
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/niah.png}
-\caption{Needle-in-a-Haystack retrieval across lengths and depths. Dark cells indicate successful retrieval; StreamingLLM and H2O retain 20\% of tokens.}
+\caption{Needle-in-a-Haystack retrieval across prompt lengths and needle depths. Dark cells indicate successful retrieval; StreamingLLM and H2O retain 20\% of tokens.}
 \label{fig:niah}
 \end{figure*}
 
 \paragraph{Needle-in-a-Haystack.}
-On the 3B model, uncompressed BF16 retrieves all 20 needles, while FP8 (19/20) and INT4 (18/20) only miss needles at 128K (Figure~\ref{fig:niah}). At 2 bits, the quantization axis matters: naive per-token INT2 drops to 0/20, whereas KIVI's per-channel key quantization recovers 14/20, failing mainly at 128K. The 1B model starts from a weaker baseline (9/20 uncompressed, mostly failing above 32K) and degrades faster under compression. Across the 10 prompts up to 32K, FP8 holds up against the baseline (), INT4 drops to 4/10, and 2-bit quantization breaks down.
+On Llama-3.2-3B, uncompressed BF16 retrieves all 20/20 needles, while FP8 (19/20) and INT4 (18/20) achieve 100\% accuracy through 64K and miss only mid-context prompts at 128K (50\% depth for FP8; 25\% and 50\% for INT4; Figure~\ref{fig:niah}). At 2~bits, quantization design is decisive: naive per-token INT2 collapses to 0/20 (degenerating into repetitive text even at 2K), whereas KIVI recovers 14/20---retrieving 13/15 prompts up to 64K before dropping to 1/5 at 128K (succeeding only at 100\% depth, where the needle's values remain in its 128-token BF16 residual buffer, while producing a near-miss typo ``Dol Park'' at 0\% depth). Llama-3.2-1B starts from a weaker baseline (9/20 uncompressed, failing on 9/10 prompts at 64K--128K) and degrades more steeply under compression. Across the 10 prompts up to 32K, FP8 holds up against the baseline (9/10 vs.\ 8/10; 11/20 vs.\ 9/20 overall, agreeing on 18/20 prompts and differing only on two borderline greedy-decoding cases), INT4 drops to 4/10 (5/20 overall), and both 2-bit caches break down (0/20 for INT2; 2/20 for KIVI, succeeding only at 100\% depth at 64K and 128K).
 
-Both eviction methods retrieve the needle almost exclusively at 100\% depth, where it falls inside the recent-token window. At earlier depths, both confidently state that the requested fact is absent. This is expected for StreamingLLM by design, but for H2O it exposes a limit of query-agnostic eviction: because heavy hitters are chosen during prefill before the query arrives, facts that draw ordinary attention while reading are discarded early.
+Both eviction methods fail on every interior depth (25\%--75\%; 0/12 per model) and retrieve the needle almost exclusively at 100\% depth, where it falls inside the recent-token window (StreamingLLM: 3/20 on 1B, 4/20 on 3B; H2O: 4/20 on 1B, 5/20 on 3B). H2O recovers one additional prompt at 0\% depth on each model (32K on 1B; 64K on 3B)---and partial fragments at 0\% depth on 3B---because tokens near the start of the prompt accumulate attention throughout prefill. Across missed earlier depths, StreamingLLM predominantly reports that the fact is absent, whereas H2O alternates between denial and essay-influenced hallucinations (e.g., advising to ``start a startup''). This highlights the core limitation of query-agnostic eviction: facts that draw ordinary attention during prefill are irrevocably discarded before the query arrives.
 
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/effective_window.png}
-\caption{Effective context window results showing prompts (out of 3) that recall the system-prompt rule. Lengths at or above the dotted line count as retained.}
+\caption{Effective context window results showing prompts (out of 3) that recall the system-prompt rule. Lengths at or above the dotted threshold ($\ge$2/3) count as retained.}
 \label{fig:window}
 \end{figure*}
 
 \paragraph{Effective Context Window.}
-On the 3B model, BF16, FP8, INT4, and KIVI all preserve the system-prompt rule up to the full 128K context (Figure~\ref{fig:window}), whereas naive INT2 fails even at 2K. On the 1B model, the uncompressed baseline also sustains a 128K effective window, suggesting that retaining a system-level rule is less demanding than retrieving a buried fact. However, FP8 and INT4 shrink its effective window to 64K. At 128K, both quantized models still recognize the rule's structure but hallucinate proper nouns from the distractor text in place of the target word. Both 2-bit variants fail at all tested lengths on the 1B model.
+On Llama-3.2-3B, BF16, FP8, and INT4 all recall the ``Velqorim'' system-prompt rule on 3/3 prompts at every length up to 128K (effective window $\ge$128K; Figure~\ref{fig:window}). KIVI also maintains an effective window of $\ge$128K, though its recall dips from 3/3 (at 2K--32K) to 2/3 at 64K and 128K, sitting right at the retention threshold; naive INT2 fails even at 2K (1/3 at 2K, 0/9 beyond; $<$2K). On Llama-3.2-1B, the uncompressed baseline likewise sustains 3/3 recall through 128K ($\ge$128K), showing that retaining a persistent system-level rule is less demanding than retrieving a buried mid-document fact. Under quantization, however, both FP8 and INT4 drop from 3/3 (2K--32K) to 2/3 at 64K and 0/3 at 128K, halving the effective window to 64K. At 128K, both typically preserve the rule's response structure but substitute unrelated words or names from the distractor passage (e.g., ``Catharine'', ``Jedediah C.\ Cleishbatham'', ``Moth'') in place of ``Velqorim''. Both 2-bit variants fall below the retention threshold at every tested length on 1B ($<$2K), with naive INT2 recalling 0/12 prompts and KIVI recalling only 1/3 at 2K and 0/9 from 32K onward.
 
 \section{Conclusion}
 \label{sec:conclusion}
