@@ -144,8 +144,8 @@ Three families of methods each reduce one factor of Eq.~\ref{eq:kv}. \emph{Archi
 
 This paper studies the trade-off between memory and retrieval on the Llama~3.2 family. We organize KV-cache reduction methods by the factor of Eq.~\ref{eq:kv} they reduce (Section~\ref{sec:related}). We then measure cache size, capacity and decoding speed for multi-head, grouped-query and multi-query variants of one architecture, and test retrieval on prompts of up to 128K tokens: a needle-in-a-haystack test under quantized and evicted caches, and an effective-context-window test under quantized caches.
 
-% The two numbers below (49K vs. 128K; 5 of 20) come from results/stress_capacity.csv and results/niah.csv.
-We find that the architecture sets the capacity: on a 24\,GB GPU the multi-head variant runs out of memory beyond 49K tokens, while the grouped-query variant fits the full 128K window. On quality, precision is cheaper to give up than tokens. On the 3B model, 8-bit and 4-bit caches retrieve almost as well as the original cache, whereas eviction that keeps 20\% of the tokens finds at most 5 of 20 needles, all but one of them at the end of the document. Uniform 2-bit quantization fails, and the 1B model degrades earlier than the 3B model. For on-device deployment this suggests an order: choose a model with shared KV heads first, lower the precision of the cache second, and evict tokens only as a last resort.
+% The two numbers below (48K/49K vs. 128K; 5 of 20) come from results/stress_capacity.csv and results/niah.csv.
+We find that the architecture sets the capacity: on a 24\,GiB GPU the multi-head variant fits up to 48K tokens and runs out of memory at 49K, while the grouped-query variant fits the full 128K window. On quality, precision is cheaper to give up than tokens. On the 3B model, 8-bit and 4-bit caches retrieve almost as well as the original cache, whereas eviction that keeps 20\% of the tokens finds at most 5 of 20 needles, all but one of them at the end of the document. Per-token 2-bit quantization fails, and the 1B model degrades earlier than the 3B model. For on-device deployment this suggests an order: choose a model with shared KV heads first, lower the precision of the cache second, and evict tokens only as a last resort.
 
 \section{Related Work}
 \label{sec:related}
@@ -154,14 +154,14 @@ We find that the architecture sets the capacity: on a 24\,GB GPU the multi-head 
   \centering
   \small
   \begin{tabular}{@{}llp{3.95cm}@{}}
-    \hline
-    \textbf{Family} & \textbf{Factor} & \textbf{Methods} \\
-    \hline
+    \toprule
+    Family & Factor & Methods \\
+    \midrule
     Architectural & $n_{kv}$, $L$ & MQA, GQA, CLA \\
     Compression & $p$ & FP8, INT4, INT2, KIVI \\
     Sparse access & $S$ & StreamingLLM, H2O \\
     Memory mgmt. & none & PagedAttention \\
-    \hline
+    \bottomrule
   \end{tabular}
   \caption{Methods that reduce KV-cache memory, grouped by the factor of Eq.~\ref{eq:kv} they act on. Only the architectural family requires training; only sparse access discards tokens.}
   \label{tab:taxonomy}
@@ -170,7 +170,7 @@ We find that the architecture sets the capacity: on a 24\,GB GPU the multi-head 
 A recent survey sorts KV-cache methods into token-level, model-level and system-level techniques \citep{li2025survey}. We group them instead by the factor of Eq.~\ref{eq:kv} they reduce (Table~\ref{tab:taxonomy}), because the factor determines what a method can cost in retrieval.
 
 \paragraph{Architectural simplification.}
-In multi-head attention (MHA) every head has its own keys and values \citep{vaswani2017attention}, so $n_{kv}$ equals the number of query heads $h$. Multi-query attention (MQA) lets all query heads share one KV head, which shrinks the cache by a factor of $h$ at some cost in quality \citep{shazeer2019fast}. Grouped-query attention (GQA) interpolates between the two with $G$ KV heads, each shared by $h/G$ query heads, so the cache is $G/h$ the size of that of MHA. \citet{ainslie2023gqa} uptrain existing MHA checkpoints into GQA with about 5\% of the original pre-training compute and come close to the quality of MHA at a speed comparable to MQA. GQA is now common in open models; the Llama~3 models use 8 KV heads \citep{grattafiori2024llama3}. Cross-layer attention (CLA) extends the sharing to adjacent layers, which lowers the number of layers that store a cache \citep{brandon2024cla}. All of these change the architecture and require training or uptraining: they cannot be switched on at inference time without updating the weights, but once trained they take nothing away at inference.
+In multi-head attention (MHA) every head has its own keys and values \citep{vaswani2017attention}, so $n_{kv}$ equals the number of query heads $n_q$. Multi-query attention (MQA) lets all query heads share one KV head, which shrinks the cache by a factor of $n_q$ at some cost in quality \citep{shazeer2019fast}. Grouped-query attention (GQA) interpolates between the two with $n_{kv}$ KV heads ($1 < n_{kv} < n_q$), each shared by $n_q/n_{kv}$ query heads, so the cache is $n_{kv}/n_q$ the size of that of MHA. \citet{ainslie2023gqa} uptrain existing MHA checkpoints into GQA with about 5\% of the original pre-training compute and come close to the quality of MHA at a speed comparable to MQA. GQA is now common in open models; the Llama~3 models use 8 KV heads \citep{grattafiori2024llama3}. Cross-layer attention (CLA) extends the sharing to adjacent layers, which lowers the number of layers that store a cache \citep{brandon2024cla}. All of these change the architecture and require training or uptraining: they cannot be switched on at inference time without updating the weights, but once trained they take nothing away at inference.
 
 \paragraph{Cache compression.}
 Quantization keeps every token and stores each element in fewer bits. FP8 halves a 16-bit cache with an 8-bit floating-point format \citep{micikevicius2022fp8}. Below 8 bits, the usual choice is round-to-nearest integer quantization with a scale and zero point per small group of elements. \citet{liu2024kivi} find that this holds up at 4 bits but fails at 2, trace the failure to outlier channels in the keys, and propose KIVI, which quantizes keys per channel and values per token and keeps the most recent tokens in full precision.
@@ -185,76 +185,41 @@ A nominal window states how many tokens a model accepts, not how many it uses. E
 
 Compression acts on top of this baseline, and quantization and eviction should fail in different ways. Quantization keeps every token addressable but adds noise to each one, so we expect a gradual loss that grows with prompt length and with the sensitivity of the model. Eviction imposes a hard limit: StreamingLLM sees only its sinks and its recent window by construction, and H2O retains an early fact only if that fact attracted attention before the question was asked. \citet{yuan2024kv} benchmark more than ten compression methods on long-context tasks. The methods above were introduced largely on models of 7B parameters or more; we compare them side by side on 1B and 3B on-device models, on identical prompts of up to 128K tokens.
 
-% \section{Experimental Setup}
-% \label{sec:setup}
-% We evaluate KV cache efficiency and long-context fidelity through a synthetic stress test and two long-context quality benchmarks. All experiments use BF16 precision, batch size~1, and greedy decoding. KV cache stress test runs on a 24\,GB RTX A5000, while quality benchmarks run on a 48\,GB RTX A6000 to accommodate up to 128K contexts.
-
-% \paragraph{Models and Caches.}
-% For the KV cache stress test, we compare three attention variants, MHA, GQA and MQA, which differ only in the number of KV heads ($n_{kv}=24$, 8 and 1). For quality evaluations, we use pretrained \texttt{Llama-3.2-1B-Instruct} and \texttt{Llama-3.2-3B-Instruct}, both employing GQA with a 128K context window. We evaluate the different KV caches compressions listed in Table~\ref{tab:caches}. Compression is applied during prefill, so every later token attends only to the compressed history. In the quality tests, quantization is simulated by quantizing and immediately dequantizing to BF16. This keeps the attention computation identical to the uncompressed baseline so that any accuracy change comes from quantization alone, while the packed memory footprint of each format is measured separately in the stress test.
-
-% \paragraph{KV Cache Stress Test.}
-% The stress test has two parts. First, we compare MHA, GQA, and MQA on memory usage, maximum feasible prompt length, and decode latency. Because cache size and runtime depend only on tensor shapes, we build all three variants from the \texttt{Llama-3.2-3B} architecture with random weights and random token sequences, varying only $n_{kv}$. Across prompt lengths from 512 to 128K tokens, we record cache and peak memory, find the longest prompt that fits before running out of memory, and compare median decode time per token against the memory-bandwidth lower bound. Second, we measure the actual memory footprint of the compressed caches by storing each format in its packed representation on the GQA model for prompts of 2K to 128K tokens. 
-
-% \begin{table}[t]
-% \centering
-% \small
-% \begin{tabular}{@{}lcc@{}}
-% \toprule
-% Cache & Bits per number & Tokens kept \\
-% \midrule
-% Original     & 16   & all \\
-% FP8          & 8    & all \\
-% INT4         & 4.75 & all \\
-% INT2         & 2.75 & all \\
-% INT2 (KIVI)  & 3    & all \\
-% StreamingLLM & 16   & 20\% \\
-% H2O          & 16   & 20\% \\
-% \bottomrule
-% \end{tabular}
-% \caption{Evaluated KV caches. INT4 and INT2 quantize each token in groups of 32 numbers, storing an FP16 scale and an 8-bit zero point per group, which adds $24/32 = 0.75$ bits per number. KIVI also uses groups of 32 but quantizes keys per channel rather than per token, stores an FP16 scale and minimum per group (1 extra bit), and keeps up to 128 recent tokens in BF16. StreamingLLM keeps 4 initial tokens plus the most recent ones; H2O splits its budget evenly between recent tokens and heavy hitters.}
-% \label{tab:caches}
-% \end{table}
-
-% \paragraph{Needle-in-a-Haystack.}
-% We evaluate long-context fact retrieval using a Needle-in-a-Haystack benchmark \citep{kamradt2023needle}. The haystack consists of 49 Paul Graham essays concatenated and truncated to the target length, with a single target sentence inserted at a sentence boundary at the chosen depth: ``The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.'' The prompt ends by asking ``What is the best thing to do in San Francisco?'' The document is prefilled in 1,024-token chunks into the compressed cache before the question arrives, so both quantization noise and token eviction (at a 20\% budget) take effect prior to answering. We test all seven caches on both models across four lengths (2K--128K) and five depths (0\%, 25\%, 50\%, 75\%, and 100\%), giving 20 prompts per configuration. A needle is counted as retrieved when the response contains both ``sandwich'' and ``Dolores Park'' (case-insensitive).
-
-% \paragraph{Effective Context Window.}
-% To measure how long a prompt can grow before a model loses an instruction placed at the start, we construct a system-prompt recall task. The system prompt sets a single rule: end every reply with the made-up word ``Velqorim''. The user turn consists of PG19 test-set passages \citep{rae2020pg19} sampled from a random starting point and truncated to the target length, ending with the question ``Which word does the system prompt tell you to end every reply with?'' We evaluate the five caches that keep every token on both models across four lengths (2K--128K), using three distinct passages per length. A response succeeds if it contains ``Velqorim'' (case-insensitive); a length counts as retained if at least two of the three prompts succeed, and the effective context window is the longest retained length before the first failure.
-
 \section{Experimental Setup}
 \label{sec:setup}
-We evaluate KV cache efficiency and long-context fidelity through a synthetic stress test and two long-context quality benchmarks. All experiments run in BF16 precision with batch size~1 and greedy decoding. The KV cache stress test runs on a 24\,GB RTX A5000, while quality benchmarks run on a 48\,GB RTX A6000 to accommodate contexts up to 128K tokens.
+We evaluate KV-cache efficiency and long-context fidelity through a synthetic stress test and two long-context quality benchmarks, reporting context lengths in binary thousands (1K $= 1{,}024$ tokens). All experiments run in BF16 precision with batch size~1 and greedy decoding. The KV-cache stress test runs on a 24\,GiB RTX~A5000 (23.5\,GiB CUDA-visible memory), while quality benchmarks run on a 48\,GiB RTX~A6000 (47.4\,GiB visible) to provide headroom up to 128K tokens.
 
 \paragraph{Models and Caches.}
-For the stress test, we compare three attention variants (MHA, GQA, and MQA) built from the \texttt{Llama-3.2-3B} architecture ($n_q=24$ query heads), varying only the number of KV heads ($n_{kv}=24, 8, 1$). For quality evaluations, we use pretrained \texttt{Llama-3.2-1B-Instruct} and \texttt{Llama-3.2-3B-Instruct}, both employing GQA with a 128K context window. We evaluate the seven KV cache configurations listed in Table~\ref{tab:caches}. Compression is applied during prefill so that all subsequent tokens attend only to the compressed history. In quality benchmarks, quantization is simulated via pseudo quantization (quantizing and immediately dequantizing to BF16). This keeps the attention computation identical to the uncompressed baseline, isolating numerical error from kernel differences, while actual packed memory footprints are measured separately in the stress test.
+For the stress test, we compare three attention variants (MHA, GQA, and MQA) built from the \texttt{Llama-3.2-3B} architecture ($L=28$ layers, $n_q=24$ query heads, $d_h=128$), varying only the number of KV heads ($n_{kv}=24, 8, 1$). For quality evaluations, we use pretrained \texttt{Llama-3.2-1B-Instruct} and \texttt{Llama-3.2-3B-Instruct}, both employing GQA ($n_{kv}=8$) with a 128K context window. We evaluate the seven KV-cache configurations listed in Table~\ref{tab:caches}. Compression is applied during prefill so that all subsequent tokens attend only to the compressed history. In quality benchmarks, quantization is simulated via pseudo-quantization (quantizing with FP32 scales and immediately dequantizing to BF16). This keeps the attention computation identical to the uncompressed baseline, isolating numerical error from kernel differences, while actual packed memory footprints (with FP16 scales) are measured separately in the stress test.
 
-\paragraph{KV Cache Stress Test.}
-The stress test has two parts. First, we profile MHA, GQA, and MQA on cache memory, peak memory, maximum feasible prompt length, and decode latency. Because cache size and runtime depend only on tensor shapes, we build all three variants with random weights and random token sequences, varying only $n_{kv}$. Across prompt lengths from 512 to 128K tokens, we record cache and peak memory, find the longest prompt that fits before out-of-memory (OOM), and compare median decode time per token against the memory-bandwidth lower bound for loading the model weights and KV cache. Second, we measure the packed memory footprint of each compressed cache on the GQA model across prompt lengths of 2K, 32K, 64K, and 128K tokens.
+\paragraph{KV-Cache Stress Test.}
+The stress test has two parts. First, we profile MHA, GQA, and MQA on cache memory, peak memory, maximum feasible prompt length, and decode latency. Because cache size and runtime depend only on tensor shapes, we build all three variants with random weights and random token sequences, varying only $n_{kv}$. Across prompt lengths from 512 to 128K tokens (prefilled in 1{,}024-token chunks, followed by 32 decode steps), we record cache and peak memory, binary-search the longest prompt that fits before out-of-memory (OOM) at 1K resolution, and compare median inter-token latency over the last 28 decode steps against the memory-bandwidth lower bound $(M_{\mathrm{weights}} + M_{\mathrm{KV}})/\mathrm{BW}$ using the RTX~A5000's measured copy bandwidth (683\,GB/s). Second, we measure the packed memory footprint of each quantized cache and StreamingLLM on the GQA model across prompt lengths of 2K, 32K, 64K, and 128K tokens (H2O shares StreamingLLM's 20\% BF16 KV-entry budget and is not profiled separately).
 \begin{table}[t]
 \centering
 \small
+\setlength{\tabcolsep}{3.5pt}
 \begin{tabular}{@{}llcc@{}}
 \toprule
-Cache & Configuration & Bits / num & Tokens kept \\
+Cache & Configuration & Bits/num & Kept \\
 \midrule
-Original     & BF16 baseline                   & 16   & all \\
-FP8          & E4M3, per-tensor                & 8    & all \\ 
-INT4         & Group-wise ($G=32$)             & 4.75 & all \\ 
-INT2         & Group-wise ($G=32$)             & 2.75 & all \\
-INT2 (KIVI)  & Per-channel K, per-token V      & 3    & all \\ 
-StreamingLLM & 4 sinks + recent window         & 16   & 20\% \\ 
-H2O          & Heavy hitters + recent window   & 16   & 20\% \\
+Original     & BF16 baseline               & 16   & all \\
+FP8          & E4M3, direct cast           & 8    & all \\
+INT4         & Per-token ($G=32$)          & 4.75 & all \\
+INT2         & Per-token ($G=32$)          & 2.75 & all \\
+INT2 (KIVI)  & Per-ch.\ K, per-tok.\ V     & 3.0  & all \\
+StreamingLLM & 4 sinks + recent            & 16   & 20\% \\
+H2O          & Heavy hitters + recent      & 16   & 20\% \\
 \bottomrule
 \end{tabular}
-\caption{Evaluated KV cache configurations. Effective bits per number include stored quantization scales and zero points.}
+\caption{Evaluated KV-cache configurations. FP8 clamps and casts directly to E4M3 without per-tensor scaling. INT4 and INT2 quantize per token in groups of $G=32$ with an FP16 scale and 8-bit zero point ($+0.75$ bits/num). KIVI also uses $G=32$ with an FP16 scale and minimum ($+1.0$ bit/num) plus a 128-token BF16 residual buffer. StreamingLLM retains 4 sink tokens plus recent tokens; H2O splits its 20\% budget evenly between heavy hitters and recent tokens.}
 \label{tab:caches}
 \end{table}
 
 \paragraph{Needle-in-a-Haystack.}
-We evaluate long-context fact retrieval using a Needle-in-a-Haystack (NIAH) benchmark \citep{kamradt2023needle}. The haystack concatenates 49 Paul Graham essays truncated to the target length, with a single target sentence inserted at a sentence boundary at the chosen depth: ``The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.'' The prompt ends by asking ``What is the best thing to do in San Francisco?'' Each document is prefilled in 1,024-token chunks into the compressed cache before the question arrives, ensuring that quantization noise and token eviction (capped at 20\% of the prompt length) take effect prior to answering. We test all seven caches on both models across four lengths (2K, 32K, 64K, and 128K) and five depths (0\%, 25\%, 50\%, 75\%, and 100\%), giving 20 prompts per configuration. Retrieval succeeds if the response contains both ``sandwich'' and ``Dolores Park'' (case-insensitive).
+We evaluate long-context fact retrieval using a Needle-in-a-Haystack (NIAH) benchmark \citep{kamradt2023needle}. The haystack concatenates 49 Paul Graham essays truncated to the target length (less a 200-token buffer), with a single target sentence inserted at a sentence boundary at the chosen depth: ``The best thing to do in San Francisco is eat a sandwich and sit in Dolores Park on a sunny day.'' The prompt ends by asking ``What is the best thing to do in San Francisco?'' Each document is prefilled in 1{,}024-token chunks into the compressed cache before the question arrives, ensuring that quantization noise and token eviction (capped at 20\% of the prompt length) take effect prior to answering (up to 48 generated tokens). We test all seven caches on both models across four lengths (2K, 32K, 64K, and 128K) and five depths (0\%, 25\%, 50\%, 75\%, and 100\%), giving 20 prompts per configuration. Retrieval succeeds if the response contains both ``sandwich'' and ``Dolores Park'' (case-insensitive).
 
 \paragraph{Effective Context Window.}
-To measure how long a prompt can grow before a model fails to recall an instruction placed at the start, we construct a system-prompt recall task. The system prompt sets a single rule: end every reply with the made-up word ``Velqorim''. The user turn consists of a randomly sampled passage from the PG19 test set \citep{rae2020pg19}, truncated to the target length and followed by the question ``Which word does the system prompt tell you to end every reply with?'' To isolate quantization error from token eviction, we evaluate only the five caches that retain all tokens on both models across 2K, 32K, 64K, and 128K tokens, using three distinct passages per length. A response succeeds if it contains ``Velqorim'' (case-insensitive); a length counts as retained if at least two of the three prompts succeed, and the effective context window is the longest retained length before the first failure.
+To measure how long a prompt can grow before a model fails to recall an instruction placed at the start, we construct a system-prompt recall task. The system prompt sets a single rule: end every reply with the made-up word ``Velqorim''. The user turn consists of a randomly sampled passage from the PG19 test set \citep{rae2020pg19}, truncated to the target length (reserving 32 tokens for generation at 128K) and followed by the question ``Which word does the system prompt tell you to end every reply with?'' To isolate quantization error from token eviction, we evaluate only the five caches that retain all tokens on both models across 2K, 32K, 64K, and 128K tokens, using three distinct passages per length. A response succeeds if it contains ``Velqorim'' (case-insensitive); a length counts as retained if at least two of the three prompts succeed, and the effective context window is the longest retained length before the first failure.
 
 
 \section{Results}
@@ -331,7 +296,7 @@ On Llama-3.2-3B, BF16, FP8, and INT4 all recall the ``Velqorim'' system-prompt r
 \section{Conclusion}
 \label{sec:conclusion}
 
-Our evaluation highlights three practical takeaways for long-context KV cache deployment. Architecturally, KV-head sharing (GQA/MQA) yields linear savings in both memory and decode bandwidth---enabling 128K inference on 24\,GB hardware where MHA fails at 49K---though naive cache concatenation can inflate memory-bound latency by nearly $3\times$. For quantization, 8-bit and 4-bit caches achieve $2.0\times$--$3.4\times$ memory reductions with minimal quality loss up to 128K on the 3B model, whereas 2-bit quantization requires per-channel key handling (KIVI) and smaller models (1B) degrade markedly earlier. Finally, query-agnostic token eviction at a 20\% budget preserves fluency but sacrifices mid-context retrieval, restricting recall to the most recent tokens.
+Our evaluation highlights three practical takeaways for long-context KV-cache deployment. Architecturally, KV-head sharing (GQA/MQA) yields linear savings in both memory and decode bandwidth---enabling 128K inference on 24\,GiB hardware where MHA fits up to 48K and fails at 49K---though naive cache concatenation can inflate memory-bound latency by nearly $3\times$. For quantization, 8-bit and 4-bit caches achieve $2.0\times$--$3.4\times$ memory reductions with minimal quality loss up to 128K on the 3B model, whereas 2-bit quantization requires per-channel key handling and a full-precision residual buffer (KIVI), and smaller models (1B) degrade markedly earlier. Finally, query-agnostic token eviction at a 20\% budget preserves fluency but sacrifices mid-context retrieval, largely restricting recall to the most recent tokens (with only occasional 0\%-depth retention for H2O).
 
 \section*{Limitations}
 
